@@ -1,401 +1,588 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#10091f">
-<meta name="description" content="REAL KING BHIM - Football tips, free games and VIP packages.">
-<title>REAL KING BHIM | Football Tips</title>
+<meta name="theme-color" content="#090909">
+<meta name="description" content="REAL KING BHIM TIPS - Christmas Special Football Predictions, Free Games and VIP 2.">
+<title>REAL KING BHIM TIPS | Christmas Special</title>
 <style>
-:root{--bg:#090711;--panel:#171025;--panel2:#211536;--purple:#a855f7;--purple2:#7929d2;--gold:#f6c65b;--white:#fff;--muted:#c5b9d4;--green:#28e98a;--line:rgba(255,255,255,.1)}
+:root{
+  --bg:#080808;
+  --panel:#171717;
+  --panel2:#22201e;
+  --orange:#e87516;
+  --gold:#f5ad36;
+  --white:#fff;
+  --muted:#bdb5ad;
+  --green:#28e98a;
+  --line:rgba(255,255,255,.12);
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--white);line-height:1.6}
-a{color:inherit}
-header{position:sticky;top:0;z-index:20;background:rgba(16,9,31,.97);border-bottom:1px solid rgba(246,198,91,.3);padding:14px 5%;backdrop-filter:blur(12px)}
-.header-inner{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:14px}
-.logo{font-size:19px;font-weight:900;letter-spacing:1px;color:var(--gold);white-space:nowrap}
-.logo span{color:#fff}
-nav{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-nav a{font-size:11px;font-weight:bold;text-decoration:none;color:#fff}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--bg);
+  color:var(--white);
+  line-height:1.6;
+}
+a{color:inherit;text-decoration:none}
+header{
+  position:sticky;
+  top:0;
+  z-index:30;
+  background:rgba(8,8,8,.96);
+  border-bottom:1px solid rgba(232,117,22,.4);
+  padding:13px 5%;
+  backdrop-filter:blur(14px);
+}
+.header-inner{
+  max-width:1150px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+.logo{
+  font-size:21px;
+  font-weight:1000;
+  letter-spacing:1px;
+  white-space:nowrap;
+  color:var(--orange);
+}
+.logo span{color:white}
+nav{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:17px;
+}
+nav a{
+  font-size:11px;
+  font-weight:900;
+}
 nav a:hover{color:var(--gold)}
-.nav-btn,.btn{border:0;border-radius:10px;padding:11px 16px;font-weight:900;cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
-.nav-btn,.btn-primary{background:linear-gradient(90deg,var(--purple2),var(--purple));color:#fff}
-.btn-gold{background:linear-gradient(90deg,#d99b24,var(--gold));color:#1a1023}
-.btn-outline{border:1px solid rgba(246,198,91,.55);color:var(--gold);background:transparent}
-.hero{text-align:center;padding:66px 18px 54px;background:radial-gradient(circle at top,rgba(168,85,247,.25),transparent 65%),linear-gradient(140deg,#10091f,#090711)}
-.hero-tag,.eyebrow{color:var(--gold);font-size:11px;font-weight:bold;letter-spacing:2px}
-.hero h1{font-size:clamp(32px,7vw,55px);line-height:1.08;margin:12px 0}
-.hero h1 span{color:var(--gold)}
-.hero p{max-width:620px;margin:0 auto 22px;color:var(--muted);font-size:14px}
-.watermark{color:rgba(246,198,91,.55);font-size:10px;letter-spacing:2px;text-align:center;margin-top:22px}
-.container{max-width:1080px;margin:auto;padding:38px 17px}
-.section-head{text-align:center;margin-bottom:24px}
-.section-head h2{font-size:25px;margin-top:5px}
-.section-head p{color:var(--muted);font-size:13px;margin-top:5px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:17px}
-.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid rgba(168,85,247,.32);border-radius:17px;padding:22px;box-shadow:0 10px 28px rgba(0,0,0,.22)}
-.card.featured{border-color:var(--gold)}
-.pill{display:inline-block;border:1px solid rgba(168,85,247,.4);background:rgba(168,85,247,.15);color:#dfc1ff;border-radius:30px;padding:4px 10px;font-size:10px;font-weight:bold;margin-bottom:11px}
-.featured .pill{border-color:rgba(246,198,91,.45);background:rgba(246,198,91,.1);color:var(--gold)}
-.card h3{font-size:18px;line-height:1.3}
-.price{font-size:32px;font-weight:900;color:var(--gold);margin:10px 0}
-.price small{font-size:12px;color:var(--muted)}
-.card p{font-size:13px;color:var(--muted)}
-.details{background:rgba(0,0,0,.22);border-radius:10px;padding:12px;margin:14px 0}
-.details div{font-size:12px;margin:5px 0}
+.nav-btn,.btn{
+  display:inline-block;
+  border:0;
+  border-radius:9px;
+  padding:12px 17px;
+  font-weight:900;
+  cursor:pointer;
+  text-align:center;
+}
+.btn-primary{
+  color:white;
+  background:linear-gradient(110deg,#b84b0b,#f18a20);
+  box-shadow:0 5px 20px rgba(232,117,22,.22);
+}
+.btn-gold{
+  color:#160c04;
+  background:linear-gradient(110deg,#d78a1d,#ffd16c);
+}
+.btn-outline{
+  color:var(--gold);
+  border:1px solid var(--orange);
+  background:transparent;
+}
+.hero{
+  min-height:590px;
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:
+    radial-gradient(ellipse at center,rgba(232,117,22,.18),transparent 60%),
+    #090909;
+  isolation:isolate;
+}
+.player-bg{
+  position:absolute;
+  inset:0;
+  z-index:-2;
+  display:flex;
+  align-items:stretch;
+  justify-content:space-between;
+  overflow:hidden;
+}
+.player-bg img{
+  width:33.333%;
+  height:100%;
+  object-fit:cover;
+  object-position:center top;
+  opacity:.72;
+  filter:contrast(1.08) saturate(1.08);
+  mask-image:linear-gradient(to bottom,#000 55%,transparent 100%);
+}
+.hero:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:
+    linear-gradient(90deg,rgba(0,0,0,.65),rgba(0,0,0,.38),rgba(0,0,0,.65)),
+    linear-gradient(0deg,#080808 0%,transparent 40%,rgba(0,0,0,.3));
+}
+.hero-content{
+  width:100%;
+  max-width:850px;
+  padding:75px 18px;
+}
+.hero-tag{
+  display:inline-block;
+  color:var(--gold);
+  font-size:11px;
+  font-weight:900;
+  letter-spacing:3px;
+  border:1px solid rgba(245,173,54,.5);
+  padding:7px 15px;
+  border-radius:30px;
+  background:rgba(0,0,0,.55);
+}
+.hero h1{
+  font-size:clamp(38px,8vw,75px);
+  line-height:1.05;
+  font-weight:1000;
+  margin:20px 0 13px;
+  text-shadow:0 5px 25px #000;
+}
+.hero h1 span{
+  color:var(--orange);
+  text-shadow:0 0 25px rgba(232,117,22,.4);
+}
+.hero p{
+  max-width:580px;
+  margin:0 auto 23px;
+  color:#e1d9d1;
+  font-size:14px;
+}
+.hero-actions{
+  display:flex;
+  gap:12px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+.watermark{
+  color:rgba(255,255,255,.55);
+  font-size:10px;
+  letter-spacing:2px;
+  margin-top:30px;
+}
+.container{
+  max-width:1100px;
+  padding:55px 17px;
+  margin:auto;
+}
+.section-head{
+  text-align:center;
+  margin-bottom:27px;
+}
+.eyebrow{
+  color:var(--orange);
+  font-size:11px;
+  font-weight:900;
+  letter-spacing:3px;
+}
+.section-head h2{
+  font-size:clamp(23px,5vw,32px);
+  margin-top:6px;
+}
+.section-head p{
+  color:var(--muted);
+  font-size:13px;
+  margin-top:5px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:18px;
+}
+.card{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(145deg,#24211e,#111);
+  border:1px solid rgba(232,117,22,.35);
+  border-radius:17px;
+  padding:23px;
+  box-shadow:0 12px 35px rgba(0,0,0,.3);
+}
+.card.featured{
+  border:1px solid var(--gold);
+  box-shadow:0 0 24px rgba(245,173,54,.1);
+}
+.card h3{font-size:19px;line-height:1.35}
+.pill{
+  display:inline-block;
+  background:rgba(232,117,22,.13);
+  border:1px solid rgba(232,117,22,.4);
+  color:#ffb56b;
+  border-radius:30px;
+  padding:4px 11px;
+  font-size:10px;
+  font-weight:900;
+  margin-bottom:12px;
+}
+.featured .pill{
+  color:var(--gold);
+  border-color:var(--gold);
+}
+.price{
+  font-size:42px;
+  font-weight:1000;
+  color:var(--gold);
+  margin:9px 0;
+  line-height:1.2;
+}
+.price small{
+  font-size:12px;
+  color:var(--muted);
+  font-weight:normal;
+}
+.old-price{
+  font-size:13px;
+  color:#a8a09a;
+  text-decoration:line-through;
+}
+.offer-label{
+  display:inline-block;
+  color:#fff;
+  background:linear-gradient(90deg,#b83e0b,#ed791b);
+  border-radius:5px;
+  padding:5px 9px;
+  font-size:10px;
+  font-weight:900;
+  letter-spacing:1px;
+  margin-bottom:9px;
+}
+.card p{
+  color:var(--muted);
+  font-size:13px;
+}
+.details{
+  background:rgba(0,0,0,.35);
+  border-radius:10px;
+  padding:13px;
+  margin:15px 0;
+}
+.details div{
+  font-size:12px;
+  margin:5px 0;
+}
 .details b{color:var(--gold)}
-.notice{background:rgba(246,198,91,.08);border:1px solid rgba(246,198,91,.24);color:#ffe3a0;border-radius:10px;padding:11px;font-size:11px;margin:12px 0}
+.notice{
+  color:#ffdda9;
+  background:rgba(232,117,22,.09);
+  border:1px solid rgba(232,117,22,.25);
+  border-radius:9px;
+  padding:11px;
+  font-size:11px;
+  margin:13px 0;
+}
 .card .btn{width:100%;margin-top:8px;font-size:12px}
-.panel{background:linear-gradient(145deg,#211536,#120d1e);border:1px solid rgba(246,198,91,.32);border-radius:17px;padding:20px}
-.game{display:grid;grid-template-columns:1fr auto;gap:12px;padding:12px 4px;border-bottom:1px solid var(--line);font-size:13px}
+.promo{
+  text-align:center;
+  background:
+    radial-gradient(circle at center,rgba(232,117,22,.2),transparent 70%),
+    #15100c;
+  border:1px solid rgba(245,173,54,.4);
+  border-radius:16px;
+  padding:25px 15px;
+  margin-bottom:25px;
+}
+.promo h3{color:var(--gold);font-size:21px}
+.promo p{font-size:12px;color:var(--muted)}
+.panel{
+  background:linear-gradient(145deg,#211c18,#111);
+  border:1px solid rgba(232,117,22,.35);
+  border-radius:16px;
+  padding:20px;
+}
+.game{
+  display:grid;
+  grid-template-columns:1fr auto;
+  gap:12px;
+  padding:13px 3px;
+  border-bottom:1px solid var(--line);
+  font-size:13px;
+}
 .game:last-child{border:0}
 .game strong{display:block}
 .game small{color:var(--muted)}
-.pick{color:var(--green);font-weight:bold;text-align:right}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
-.gallery img{width:100%;height:180px;object-fit:cover;border-radius:11px;border:1px solid rgba(246,198,91,.3)}
-.support{text-align:center;background:linear-gradient(140deg,#211536,#10091f);border:1px solid rgba(168,85,247,.3);border-radius:17px;padding:26px 18px}
-.support p{color:var(--muted);font-size:13px;margin:8px 0 15px}
-footer{text-align:center;padding:25px;color:#9d91aa;font-size:11px;border-top:1px solid var(--line)}
-.hidden{display:none!important}
-#authGate{position:fixed;inset:0;z-index:100;background:rgba(5,3,10,.96);display:flex;align-items:center;justify-content:center;padding:18px;overflow:auto}
-.auth-box{width:100%;max-width:420px;background:linear-gradient(145deg,#211536,#10091f);border:1px solid rgba(246,198,91,.4);border-radius:20px;padding:25px;box-shadow:0 20px 60px #000}
-.auth-logo{text-align:center;color:var(--gold);font-weight:900;font-size:23px}
-.auth-sub{text-align:center;color:var(--muted);font-size:12px;margin:4px 0 20px}
-.tabs{display:flex;gap:8px;margin-bottom:17px}
-.tabs button{flex:1;padding:10px;border-radius:9px;border:1px solid var(--line);background:#171025;color:#fff;font-weight:bold}
-.tabs button.active{background:var(--purple2);border-color:var(--purple)}
-.field{margin:11px 0}
-.field label{display:block;color:var(--muted);font-size:11px;margin-bottom:5px}
-.field input{width:100%;padding:13px;border-radius:9px;border:1px solid rgba(255,255,255,.16);background:#0d0915;color:#fff;outline:none}
-.field input:focus{border-color:var(--purple)}
-.auth-box .btn{width:100%;margin-top:8px}
-.fine{font-size:10px;color:#a99bb8;margin-top:13px;text-align:center}
-.msg{font-size:12px;color:var(--gold);margin-top:10px;min-height:18px}
-.userbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:#171025;border:1px solid var(--line);padding:12px 15px;border-radius:12px;margin-bottom:18px}
-@media(max-width:650px){
-.header-inner{flex-direction:column}
-nav{justify-content:center;gap:11px}
-.hero{padding:48px 16px}
-.container{padding:30px 14px}
-.game{font-size:12px}
+.pick{
+  color:var(--green);
+  font-weight:900;
+  text-align:right;
+}
+.code-box{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-bottom:13px;
+}
+.booking-code{
+  color:var(--green);
+  font-size:18px;
+  font-weight:1000;
+  letter-spacing:2px;
+}
+.copy-btn{
+  border:1px solid var(--green);
+  color:var(--green);
+  background:transparent;
+  padding:7px 12px;
+  border-radius:7px;
+  font-weight:bold;
+  cursor:pointer;
+}
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:12px;
+}
+.gallery img{
+  width:100%;
+  height:190px;
+  object-fit:cover;
+  border-radius:11px;
+  border:1px solid rgba(245,173,54,.4);
+}
+.support{
+  text-align:center;
+  background:linear-gradient(145deg,#24170e,#111);
+  border:1px solid rgba(232,117,22,.4);
+  border-radius:17px;
+  padding:30px 18px;
+}
+.support p{
+  color:var(--muted);
+  font-size:13px;
+  margin:9px 0 17px;
+}
+footer{
+  text-align:center;
+  padding:25px 15px;
+  color:#9b938b;
+  font-size:11px;
+  border-top:1px solid var(--line);
+}
+@keyframes glow{
+  0%,100%{box-shadow:0 0 10px rgba(232,117,22,.1)}
+  50%{box-shadow:0 0 28px rgba(232,117,22,.35)}
+}
+.featured{animation:glow 3s infinite}
+@media(max-width:700px){
+  .header-inner{flex-direction:column}
+  nav{gap:11px}
+  nav a{font-size:10px}
+  .hero{min-height:510px}
+  .player-bg img{width:33.333%;opacity:.62}
+  .hero-content{padding:65px 13px}
+  .container{padding:40px 14px}
+  .game{font-size:12px}
+  .game .pick{max-width:130px}
 }
 </style>
 </head>
 <body>
-
-<!-- SIGN IN AND REGISTRATION -->
-<div id="authGate">
-  <div class="auth-box">
-    <div class="auth-logo">REAL KING BHIM</div>
-    <div class="auth-sub">FOOTBALL TIPS • FREE & VIP ACCESS</div>
-    <div class="tabs">
-      <button id="loginTab" class="active" type="button" onclick="showAuth('login')">SIGN IN</button>
-      <button id="registerTab" type="button" onclick="showAuth('register')">CREATE ACCOUNT</button>
-    </div>
-
-    <form id="loginForm" onsubmit="login(event)">
-      <div class="field">
-        <label>Email address</label>
-        <input id="loginEmail" type="email" autocomplete="username" required placeholder="Enter your email">
-      </div>
-      <div class="field">
-        <label>Password</label>
-        <input id="loginPassword" type="password" autocomplete="current-password" required placeholder="Enter your password">
-      </div>
-      <button class="btn btn-primary" type="submit">SIGN IN</button>
-    </form>
-
-    <form id="registerForm" class="hidden" onsubmit="register(event)">
-      <div class="field">
-        <label>Full name</label>
-        <input id="regName" required placeholder="Your full name">
-      </div>
-      <div class="field">
-        <label>Email address</label>
-        <input id="regEmail" type="email" required placeholder="Your email">
-      </div>
-      <div class="field">
-        <label>Create password</label>
-        <input id="regPassword" type="password" minlength="8" required placeholder="At least 8 characters">
-      </div>
-      <button class="btn btn-primary" type="submit">CREATE ACCOUNT</button>
-    </form>
-
-    <div id="authMessage" class="msg" role="status"></div>
-    <div class="fine">Demo sign-in for the HTML preview. Real secure accounts require server-side authentication. Do not use a password you use elsewhere.</div>
-  </div>
-</div>
-
 <header>
   <div class="header-inner">
     <div class="logo">REAL KING <span>BHIM</span></div>
     <nav>
       <a href="#home">HOME</a>
-      <a href="#dashboard">DASHBOARD</a>
+      <a href="#packages">CHRISTMAS OFFERS</a>
       <a href="#games">FREE GAMES</a>
-      <a href="#packages">VIP PACKAGES</a>
       <a href="#winners">WINNING TICKETS</a>
       <a href="#support">SUPPORT</a>
-      <button class="nav-btn" onclick="logout()">SIGN OUT</button>
     </nav>
   </div>
 </header>
-
+<!-- HERO WITH THREE PLAYERS -->
 <section class="hero" id="home">
-  <div class="hero-tag">WELCOME TO REALKINGBHIM TIPS</div>
-  <h1>FOOTBALL TIPS<br><span>VIP • FREE • PREMIUM</span></h1>
-  <p>Welcome to RealKingBhim Tips. Sign in to view today's free games, explore VIP packages and manage your subscriber experience.</p>
-  <a href="#packages" class="btn btn-primary">VIEW AVAILABLE PACKAGES</a>
-  <div class="watermark">REALKINGBHIM TIPS • 5 DECEMBER 2026</div>
+  <div class="player-bg">
+    <img src="player-1.jpeg" alt="Football player one">
+    <img src="player-2.jpeg" alt="Football player two">
+    <img src="player-3.jpeg" alt="Football player three">
+  </div>
+  <div class="hero-content">
+    <div class="hero-tag">WELCOME TO REALKINGBHIM TIPS</div>
+    <h1>REAL KING<br><span>BHIM TIPS</span></h1>
+    <p>
+      YOUR HOME OF FOOTBALL ANALYSIS.
+      FREE GAMES • CHRISTMAS SPECIAL • VIP 2.
+      BIGGER ENERGY. BETTER PRESENTATION.
+    </p>
+    <div class="hero-actions">
+      <a href="#packages" class="btn btn-primary">VIEW CHRISTMAS OFFERS</a>
+      <a href="#games" class="btn btn-gold">FREE GAMES</a>
+    </div>
+    <div class="watermark">
+      REALKINGBHIM TIPS • SUNDAY 6 DECEMBER 2026
+    </div>
+  </div>
 </section>
-
-<!-- SUBSCRIBER DASHBOARD -->
-<main class="container" id="dashboard">
-  <div class="userbar">
-    <div>
-      <b id="welcomeName">Welcome, subscriber</b>
-      <div style="color:var(--muted);font-size:11px">Your RealKingBhim Tips dashboard</div>
-    </div>
-    <span class="pill">MEMBER AREA</span>
-  </div>
-  <div class="section-head">
-    <div class="eyebrow">YOUR ACCOUNT</div>
-    <h2>SUBSCRIBER DASHBOARD</h2>
-    <p>Quick access to games, packages and support.</p>
-  </div>
-  <div class="grid">
-    <div class="card">
-      <span class="pill">FREE ACCESS</span>
-      <h3>Free Games</h3>
-      <p>View today's free selections and booking code.</p>
-      <a class="btn btn-primary" href="#games">VIEW FREE GAMES</a>
-    </div>
-    <div class="card featured">
-      <span class="pill">PREMIUM</span>
-      <h3>VIP Packages</h3>
-      <p>Explore Christmas Odds and VIP 2 offers.</p>
-      <a class="btn btn-gold" href="#packages">VIEW VIP PACKAGES</a>
-    </div>
-    <div class="card">
-      <span class="pill">HELP DESK</span>
-      <h3>Customer Support</h3>
-      <p>Contact admin for payment verification and assistance.</p>
-      <a class="btn btn-outline" href="#support">CONTACT SUPPORT</a>
-    </div>
-  </div>
-</main>
-
-<!-- VIP PACKAGES -->
+<!-- CHRISTMAS OFFERS -->
 <section class="container" id="packages">
   <div class="section-head">
-    <div class="eyebrow">CHOOSE YOUR PACKAGE</div>
-    <h2>AVAILABLE VIP OFFERS</h2>
-    <p>Paid selections and booking codes are not displayed on this public page.</p>
+    <div class="eyebrow">LIMITED CHRISTMAS PROMOTION</div>
+    <h2>🎄 TODAY'S SPECIAL OFFERS</h2>
+    <p>Enjoy our special promotional prices for today.</p>
   </div>
-
+  <div class="promo">
+    <h3>🔥 CHRISTMAS SPECIAL DEALS 🔥</h3>
+    <p>Special prices. Premium football analysis. RealKingBhim Tips.</p>
+  </div>
   <div class="grid">
+    <!-- CHRISTMAS ODDS -->
     <div class="card">
-      <span class="pill">CHRISTMAS ODDS</span>
+      <span class="pill">🎄 CHRISTMAS ODDS</span>
+      <div class="offer-label">SPECIAL CHRISTMAS OFFER</div>
       <h3>CHRISTMAS ODDS TICKET</h3>
-      <div class="price">GH₵30</div>
-      <p>Access to the Christmas Odds package after payment confirmation.</p>
+      <div class="price">GH₵10</div>
+      <div class="old-price">Regular price: GH₵30</div>
+      <p>Get access to today's Christmas Odds package after payment confirmation.</p>
       <div class="details">
         <div><b>Package:</b> Christmas Odds</div>
-        <div><b>Total odds:</b> 20.59</div>
+        <div><b>Selections:</b> 12 games</div>
+        <div><b>Price:</b> GH₵10</div>
         <div><b>Access:</b> Paid ticket</div>
       </div>
-      <div class="notice">Your booking code and full paid selections are released only after payment verification.</div>
-      <a class="btn btn-primary" href="https://paystack.shop/pay/p5tgcalrh1" target="_blank" rel="noopener">PAY FOR CHRISTMAS ODDS</a>
+      <div class="notice">
+        Paid selections and booking code are provided privately after payment has been verified by admin.
+      </div>
+      <a class="btn btn-primary"
+         href="https://paystack.shop/pay/p5tgcalrh1"
+         target="_blank" rel="noopener">
+         BUY CHRISTMAS ODDS • GH₵10
+      </a>
     </div>
-
+    <!-- VIP 2 -->
     <div class="card featured">
-      <span class="pill">VIP 2</span>
-      <h3>VIP 2 TICKET</h3>
-      <div class="price">GH₵50</div>
-      <p>Access to the VIP 2 package after payment confirmation.</p>
+      <span class="pill">💎 VIP 2</span>
+      <div class="offer-label">SPECIAL VIP OFFER</div>
+      <h3>VIP 2 PREMIUM TICKET</h3>
+      <div class="price">GH₵20</div>
+      <div class="old-price">Regular price: GH₵50</div>
+      <p>Get access to today's VIP 2 package after payment confirmation.</p>
       <div class="details">
         <div><b>Package:</b> VIP 2</div>
-        <div><b>Total odds:</b> 32.31</div>
+        <div><b>Selections:</b> 11 games</div>
+        <div><b>Price:</b> GH₵20</div>
         <div><b>Access:</b> Paid ticket</div>
       </div>
-      <div class="notice">Your booking code and full paid selections are released only after payment verification.</div>
-      <a class="btn btn-gold" href="https://paystack.shop/pay/-5y0qyoakx" target="_blank" rel="noopener">PAY FOR VIP 2</a>
-    </div>
-
-    <div class="card">
-      <span class="pill">PRIVATE MEMBERSHIP</span>
-      <h3>VIP GROUP</h3>
-      <div class="price">GH₵100 <small>/ 2 MONTHS</small></div>
-      <p>Join the private RealKingBhim Tips VIP Group for selected analysis and group updates.</p>
-      <div class="details">
-        <div><b>Duration:</b> 2 months</div>
-        <div><b>Access:</b> Private group invitation</div>
+      <div class="notice">
+        Paid selections and booking code are provided privately after payment has been verified by admin.
       </div>
-      <div class="notice">Contact admin after payment for membership verification and your invitation.</div>
-      <a class="btn btn-primary" href="https://paystack.shop/pay/ifnkjy93om" target="_blank" rel="noopener">JOIN VIP GROUP</a>
+      <a class="btn btn-gold"
+         href="https://paystack.shop/pay/-5y0qyoakx"
+         target="_blank" rel="noopener">
+         BUY VIP 2 • GH₵20
+      </a>
     </div>
   </div>
 </section>
-
 <!-- FREE GAMES -->
 <section class="container" id="games">
   <div class="section-head">
-    <div class="eyebrow">SATURDAY • 5 DECEMBER 2026</div>
-    <h2>FREE GAMES</h2>
-    <p>Today's free selections supplied by RealKingBhim Tips.</p>
+    <div class="eyebrow">SUNDAY • 6 DECEMBER 2026</div>
+    <h2>🆓 TODAY'S FREE GAMES</h2>
+    <p>Free selections from RealKingBhim Tips.</p>
   </div>
-
   <div class="panel">
-    <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px">
-      <b style="color:var(--gold)">FREE TICKET • 8 SELECTIONS</b>
-      <b style="color:var(--green)">BOOKING CODE: CZ5QJC</b>
-    </div>
-
-    <div class="game">
-      <div><strong>Man Utd vs Coventry City</strong><small>Handicap 0:2</small></div>
-      <div class="pick">Away (0:2) · 1.59</div>
+    <div class="code-box">
+      <b style="color:var(--gold)">FREE TICKET • 4 SELECTIONS</b>
+      <div>
+        <span class="booking-code" id="freeCode">9NL6XG</span>
+        <button class="copy-btn" onclick="copyCode()">COPY CODE</button>
+      </div>
     </div>
     <div class="game">
-      <div><strong>Brentford vs Man City</strong><small>Asian Handicap -0.5</small></div>
-      <div class="pick">Away (+0.5) · 1.36</div>
+      <div>
+        <strong>Panathinaikos vs Aris Thessaloniki</strong>
+        <small>1X2</small>
+      </div>
+      <div class="pick">Home · 1.34</div>
     </div>
     <div class="game">
-      <div><strong>Barcelona vs Celta</strong><small>Corners - Over/Under</small></div>
-      <div class="pick">Over 7.5 · 1.28</div>
+      <div>
+        <strong>SV 07 Elversberg vs Stuttgart</strong>
+        <small>1X2</small>
+      </div>
+      <div class="pick">Away · 1.92</div>
     </div>
     <div class="game">
-      <div><strong>Rayo Vallecano vs Levante</strong><small>Over/Under</small></div>
-      <div class="pick">Under 3.5 · 1.48</div>
+      <div>
+        <strong>Gremio FB Porto Alegrense RS vs SE Palmeiras SP</strong>
+        <small>1X2</small>
+      </div>
+      <div class="pick">Away · 1.60</div>
     </div>
     <div class="game">
-      <div><strong>Villarreal vs Real Sociedad</strong><small>Asian Handicap 0.5</small></div>
-      <div class="pick">Home (+0.5) · 1.31</div>
-    </div>
-    <div class="game">
-      <div><strong>Monza vs Como 1907</strong><small>1X2</small></div>
-      <div class="pick">Away · 1.40</div>
-    </div>
-    <div class="game">
-      <div><strong>Frosinone vs Inter</strong><small>Double Chance</small></div>
-      <div class="pick">Draw or Away · 1.17</div>
-    </div>
-    <div class="game">
-      <div><strong>Napoli vs Lecce</strong><small>1X2</small></div>
+      <div>
+        <strong>Ajax vs FC Utrecht</strong>
+        <small>1X2</small>
+      </div>
       <div class="pick">Home · 1.33</div>
     </div>
-
-    <div class="notice">Free booking code is visible. Please bet responsibly; football predictions are not guaranteed.</div>
+    <div class="notice">
+      Free booking code is publicly available. Please bet responsibly. Football predictions are not guaranteed.
+    </div>
   </div>
 </section>
-
 <!-- WINNING TICKETS -->
 <section class="container" id="winners">
   <div class="section-head">
     <div class="eyebrow">OUR JOURNEY</div>
-    <h2>PREVIOUS WINNING TICKETS</h2>
-    <p>Add your images IMG_0547.jpeg to IMG_0551.jpeg to the same GitHub folder as this HTML file.</p>
+    <h2>🏆 PREVIOUS WINNING TICKETS</h2>
+    <p>RealKingBhim Tips winning ticket gallery.</p>
   </div>
   <div class="gallery">
-    <img src="IMG_0547.jpeg" alt="Previous winning ticket 1" onerror="this.style.display='none'">
-    <img src="IMG_0548.jpeg" alt="Previous winning ticket 2" onerror="this.style.display='none'">
-    <img src="IMG_0549.jpeg" alt="Previous winning ticket 3" onerror="this.style.display='none'">
-    <img src="IMG_0550.jpeg" alt="Previous winning ticket 4" onerror="this.style.display='none'">
-    <img src="IMG_0551.jpeg" alt="Previous winning ticket 5" onerror="this.style.display='none'">
+    <img src="IMG_0547.jpeg" alt="Winning ticket 1" onerror="this.style.display='none'">
+    <img src="IMG_0548.jpeg" alt="Winning ticket 2" onerror="this.style.display='none'">
+    <img src="IMG_0549.jpeg" alt="Winning ticket 3" onerror="this.style.display='none'">
+    <img src="IMG_0550.jpeg" alt="Winning ticket 4" onerror="this.style.display='none'">
+    <img src="IMG_0551.jpeg" alt="Winning ticket 5" onerror="this.style.display='none'">
   </div>
 </section>
-
 <!-- SUPPORT -->
 <section class="container" id="support">
   <div class="support">
     <h2 style="color:var(--gold)">NEED HELP?</h2>
-    <p>For payment verification, VIP membership or any questions, contact RealKingBhim Tips support.</p>
-    <a class="btn" style="background:#20c76b;color:#fff" href="https://wa.me/233597529539" target="_blank" rel="noopener">CHAT WITH ADMIN ON WHATSAPP</a>
+    <p>
+      For payment verification, booking code delivery,
+      VIP enquiries or other assistance, contact our admin.
+    </p>
+    <a class="btn"
+       style="background:#20c76b;color:#fff"
+       href="https://wa.me/233597529539"
+       target="_blank" rel="noopener">
+       CHAT WITH ADMIN ON WHATSAPP
+    </a>
   </div>
 </section>
-
 <footer>
-  © 2026 REALKINGBHIM TIPS. ALL RIGHTS RESERVED.<br>
-  REAL KING BHIM • FOOTBALL TIPS • VIP GROUP
+  © 2026 REALKINGBHIM TIPS. ALL RIGHTS RESERVED.
+  <br>
+  REAL KING BHIM • FOOTBALL TIPS • CHRISTMAS SPECIAL
 </footer>
-
 <script>
-/*
-  FRONT-END PREVIEW ONLY:
-  This demo stores a basic profile in this browser. It is NOT secure authentication.
-  Do not use real/reused passwords. For production, connect Cloudflare Worker + D1
-  and verify Paystack transactions server-side before returning paid ticket details.
-*/
-const USERS_KEY='rkb_demo_users_v1';
-const SESSION_KEY='rkb_demo_session_v1';
-
-function getUsers(){
-  try{return JSON.parse(localStorage.getItem(USERS_KEY)||'[]')}
-  catch(e){return []}
-}
-
-function showAuth(mode){
-  const login=mode==='login';
-  document.getElementById('loginForm').classList.toggle('hidden',!login);
-  document.getElementById('registerForm').classList.toggle('hidden',login);
-  document.getElementById('loginTab').classList.toggle('active',login);
-  document.getElementById('registerTab').classList.toggle('active',!login);
-  document.getElementById('authMessage').textContent='';
-}
-
-function register(e){
-  e.preventDefault();
-  const name=document.getElementById('regName').value.trim();
-  const email=document.getElementById('regEmail').value.trim().toLowerCase();
-  const password=document.getElementById('regPassword').value;
-  const users=getUsers();
-
-  if(users.some(u=>u.email===email)){
-    document.getElementById('authMessage').textContent='An account with this email already exists. Please sign in.';
-    return;
+function copyCode(){
+  const code=document.getElementById('freeCode').textContent.trim();
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(code).then(()=>{
+      alert('Free booking code copied: '+code);
+    }).catch(()=>{
+      alert('Your free booking code is: '+code);
+    });
+  }else{
+    alert('Your free booking code is: '+code);
   }
-
-  users.push({name,email,password});
-  localStorage.setItem(USERS_KEY,JSON.stringify(users));
-  localStorage.setItem(SESSION_KEY,JSON.stringify({name,email}));
-  enterSite({name,email});
 }
-
-function login(e){
-  e.preventDefault();
-  const email=document.getElementById('loginEmail').value.trim().toLowerCase();
-  const password=document.getElementById('loginPassword').value;
-  const user=getUsers().find(u=>u.email===email&&u.password===password);
-
-  if(!user){
-    document.getElementById('authMessage').textContent='Email or password is incorrect. If you are new, create an account.';
-    return;
-  }
-
-  localStorage.setItem(SESSION_KEY,JSON.stringify({name:user.name,email:user.email}));
-  enterSite(user);
-}
-
-function enterSite(user){
-  document.getElementById('authGate').classList.add('hidden');
-  document.getElementById('welcomeName').textContent='Welcome, '+(user.name||'subscriber');
-}
-
-function logout(){
-  localStorage.removeItem(SESSION_KEY);
-  document.getElementById('authGate').classList.remove('hidden');
-  showAuth('login');
-}
-
-(function(){
-  try{
-    const session=JSON.parse(localStorage.getItem(SESSION_KEY)||'null');
-    if(session&&session.email)enterSite(session);
-  }catch(e){}
-})();
 </script>
 </body>
 </html>
-
