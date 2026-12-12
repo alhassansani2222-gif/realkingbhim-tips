@@ -1,69 +1,711 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
+<meta name="description" content="REALKINGBHIM TIPS - Premium football predictions">
+<title>REALKINGBHIM TIPS | VIP FOOTBALL TIPS</title>
+
+<style>
+:root{
+ --black:#111;
+ --white:#fff;
+ --gold:#c99b35;
+ --red:#d71920;
+ --grey:#777;
+ --green:#159653;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ background:#f5f5f5;color:#171717;
+ font-family:Arial,Helvetica,sans-serif;
+ font-size:13px;line-height:1.5;
+}
+a{text-decoration:none;color:inherit}
+header{
+ position:sticky;top:0;z-index:50;
+ background:#111;color:white;
+ border-bottom:3px solid var(--gold);
+}
+.header-inner{
+ max-width:1100px;margin:auto;padding:13px 15px;
+ display:flex;align-items:center;
+ justify-content:space-between;gap:12px;
+}
+.logo{font-size:19px;font-weight:1000;white-space:nowrap}
+.logo span{color:#e2b64e}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{font-size:10px;font-weight:900;color:white}
+.menu-btn{
+ display:none;background:none;border:1px solid #555;
+ color:white;padding:6px 10px;border-radius:5px;font-size:18px;
+}
+.hero{
+ background:#171717;color:white;text-align:center;
+ padding:42px 15px 35px;border-bottom:4px solid var(--gold);
+}
+.hero-tag{
+ display:inline-block;border:1px solid var(--gold);
+ color:#e8c36c;border-radius:20px;padding:5px 12px;
+ font-size:9px;font-weight:900;letter-spacing:1.5px;
+}
+.hero h1{font-size:clamp(29px,6vw,48px);line-height:1.1;margin:13px 0}
+.hero h1 span{color:#e5b94d}
+.hero p{font-size:11px;color:#ddd}
+.hero-actions{
+ display:flex;justify-content:center;gap:9px;
+ flex-wrap:wrap;margin-top:18px;
+}
+.btn{
+ display:inline-block;padding:11px 16px;border:0;
+ border-radius:5px;font-weight:900;font-size:10px;
+ text-align:center;cursor:pointer;
+}
+.btn-red{background:var(--red);color:white}
+.btn-dark{background:white;color:#111}
+.btn-gold{background:var(--gold);color:#111}
+.container{max-width:1050px;margin:auto;padding:30px 14px}
+.section-head{text-align:center;margin-bottom:20px}
+.eyebrow{
+ color:#a77a1e;font-weight:900;font-size:9px;letter-spacing:2px;
+}
+.section-head h2{font-size:22px;margin:5px 0}
+.section-head p{font-size:11px;color:#777}
+.sale-banner{
+ background:#171717;color:white;text-align:center;
+ border-left:4px solid var(--gold);
+ padding:13px;border-radius:5px;margin-bottom:15px;
+}
+.sale-banner h3{font-size:15px}
+.sale-banner p{font-size:10px;color:#ddd}
+.packages{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+ gap:15px;
+}
+.package{
+ background:white;border:1px solid #ddd;border-radius:8px;
+ overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.05);
+}
+.package-head{
+ background:#171717;color:white;padding:13px 15px;
+ border-bottom:3px solid var(--gold);
+}
+.package-head h3{font-size:15px}
+.package-head small{color:#e5c16e;font-size:9px;font-weight:900}
+.package-body{padding:15px}
+.price{font-size:31px;font-weight:1000;margin:7px 0}
+.package-desc{font-size:11px;color:#666}
+.package-details{
+ border-top:1px solid #eee;border-bottom:1px solid #eee;
+ margin:13px 0;padding:9px 0;
+}
+.package-details div{
+ display:flex;justify-content:space-between;
+ gap:8px;font-size:11px;padding:4px 0;
+}
+.package-details b{color:#222}
+.package-details span{color:#777;text-align:right}
+.status{
+ display:inline-block;border-radius:20px;padding:4px 9px;
+ font-size:9px;font-weight:900;
+}
+.on-sale{background:#ffe8e9;color:#bd111a}
+.ticket-list{display:grid;gap:9px;margin-top:14px}
+.fixture{
+ display:grid;grid-template-columns:minmax(0,1fr) auto;
+ align-items:center;gap:8px;padding:10px;
+ background:#fff;border:1px solid #e5e5e5;border-radius:6px;
+}
+.fixture-main{min-width:0}
+.teams{
+ display:flex;align-items:center;gap:7px;
+ justify-content:space-between;
+}
+.team{
+ display:flex;align-items:center;gap:6px;
+ min-width:0;flex:1;
+}
+.team:last-child{justify-content:flex-end;text-align:right}
+.team-name{font-size:10px;font-weight:800;line-height:1.2}
+.badge{
+ width:30px;height:30px;object-fit:contain;
+ flex:0 0 30px;border-radius:50%;
+}
+.vs{font-size:8px;color:#999;font-weight:900;flex:0 0 auto}
+.fixture-meta{font-size:9px;color:#888;margin-top:5px}
+.fixture-lock{
+ color:#9b741f;font-size:9px;font-weight:900;white-space:nowrap;
+ text-align:center;
+}
+.lock-symbol{font-size:16px}
+.ticket-note{
+ background:#f8f8f8;border:1px dashed #ccc;
+ padding:12px;border-radius:6px;margin-top:13px;
+ font-size:10px;color:#666;text-align:center;
+}
+.notice{
+ background:#fff8e9;border:1px solid #ecd49a;
+ padding:10px;border-radius:5px;font-size:10px;
+ color:#634b1c;margin:12px 0;
+}
+.package .btn{width:100%;margin-top:9px}
+.winner-box{
+ background:#fff;border:1px solid #d9e8dd;
+ border-top:4px solid var(--green);
+ border-radius:7px;padding:15px;
+}
+.winner-top{
+ display:flex;justify-content:space-between;
+ align-items:center;gap:10px;flex-wrap:wrap;
+}
+.winner-top h3{font-size:15px}
+.won-badge{
+ background:#dff6e8;color:#087a39;
+ padding:5px 10px;border-radius:20px;
+ font-size:10px;font-weight:1000;
+}
+.winner-stats{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:8px;margin:13px 0;
+}
+.stat{background:#f5f8f5;padding:9px;border-radius:5px;text-align:center}
+.stat small{display:block;font-size:8px;color:#777}
+.stat strong{font-size:13px;color:#138044}
+.result-list{display:grid;gap:7px;margin-top:12px}
+.result{
+ display:flex;align-items:center;justify-content:space-between;
+ gap:8px;padding:9px;background:#f8faf8;
+ border:1px solid #e6eee8;border-radius:5px;
+}
+.result-info{min-width:0;flex:1}
+.result-teams{font-size:10px;font-weight:800}
+.result-pick{font-size:9px;color:#777;margin-top:2px}
+.result-won{font-size:9px;font-weight:1000;color:#128044;white-space:nowrap}
+.gallery{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));
+ gap:10px;
+}
+.gallery img{
+ width:100%;height:160px;object-fit:cover;
+ border:1px solid #ddd;border-radius:6px;cursor:pointer;
+}
+.support{
+ background:#171717;color:white;text-align:center;
+ padding:24px 15px;border-radius:7px;
+ border-bottom:3px solid var(--gold);
+}
+.support h2{font-size:19px;color:#e7bd59}
+.support p{font-size:10px;color:#ddd;margin:8px 0 15px}
+footer{background:#111;color:#aaa;text-align:center;padding:19px 10px;font-size:9px}
+.lightbox{
+ display:none;position:fixed;inset:0;z-index:100;
+ background:rgba(0,0,0,.96);align-items:center;
+ justify-content:center;padding:18px;
+}
+.lightbox img{max-width:100%;max-height:85vh;object-fit:contain}
+.lightbox button{
+ position:absolute;right:15px;top:12px;
+ border:0;background:#d71920;color:white;
+ width:36px;height:36px;border-radius:50%;font-size:22px;
+}
+@media(max-width:650px){
+ .header-inner{flex-wrap:wrap}
+ .menu-btn{display:block}
+ nav{display:none;width:100%;padding:8px 0 4px;gap:13px}
+ nav.open{display:flex}
+ nav a{font-size:10px}
+ .container{padding:25px 11px}
+ .section-head h2{font-size:20px}
+ .fixture{padding:9px 7px}
+ .badge{width:26px;height:26px;flex-basis:26px}
+ .team-name{font-size:9px}
+ .fixture-lock{font-size:8px}
+ .winner-stats{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="header-inner">
+  <div class="logo">REAL KING <span>BHIM TIPS</span></div>
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+  <nav id="navigation">
+   <a href="#home">HOME</a>
+   <a href="#vip1">VIP 1</a>
+   <a href="#vip2">VIP 2</a>
+   <a href="#vip3">VVIP 3</a>
+   <a href="#results">RESULTS</a>
+   <a href="#gallery">WINNING TICKETS</a>
+   <a href="#support">SUPPORT</a>
+  </nav>
+ </div>
+</header>
+
+<section class="hero" id="home">
+ <div class="hero-tag">WELCOME TO REALKINGBHIM TIPS</div>
+ <h1>REAL KING<br><span>BHIM TIPS</span></h1>
+ <p>PREMIUM FOOTBALL ANALYSIS • VIP TICKETS • FIXED GAMES</p>
+ <div class="hero-actions">
+  <a class="btn btn-red" href="#vip1">GET VIP 1</a>
+  <a class="btn btn-dark" href="#vip2">GET VIP 2</a>
+  <a class="btn btn-gold" href="#vip3">GET VVIP 3</a>
+ </div>
+ <p style="margin-top:20px;color:#c9a24b;font-size:9px;font-weight:bold;letter-spacing:1.5px">
+  REALKINGBHIM TIPS • PREMIUM TICKETS
+ </p>
+</section>
+
+<!-- VIP 1 -->
+<section class="container" id="vip1">
+ <div class="section-head">
+  <div class="eyebrow">PREMIUM FOOTBALL TICKET</div>
+  <h2>VIP 1 — CHRISTMAS ODDS</h2>
+  <p>15 selected fixtures</p>
+ </div>
+
+ <div class="sale-banner">
+  <h3>🔥 VIP 1 CHRISTMAS ODDS AVAILABLE!</h3>
+  <p>Premium football selections from RealKingBhim Tips</p>
+ </div>
+
+ <div class="packages">
+  <article class="package">
+   <div class="package-head">
+    <small>VIP 1 • CHRISTMAS ODDS</small>
+    <h3>15-GAME PREMIUM TICKET</h3>
+   </div>
+   <div class="package-body">
+    <span class="status on-sale">● ON SALE</span>
+    <div class="price">GH₵25</div>
+    <p class="package-desc">Get access to the full VIP 1 ticket after payment verification.</p>
+
+    <div class="package-details">
+     <div><b>Package</b><span>VIP 1 Christmas Odds</span></div>
+     <div><b>Fixtures</b><span>15 Games</span></div>
+     <div><b>Total Odds</b><span>35.52</span></div>
+     <div><b>Price</b><span>GH₵25</span></div>
+    </div>
+
+    <div class="notice">
+     🔒 All selections and booking code are locked.
+     They are released only after payment verification.
+    </div>
+
+    <a class="btn btn-red" href="https://paystack.shop/pay/p5tgcalrh1" target="_blank" rel="noopener">
+     BUY VIP 1 • GH₵25
+    </a>
+   </div>
+  </article>
+
+  <article class="package">
+   <div class="package-head">
+    <small>YOUR VIP 1 FIXTURES</small>
+    <h3>15 MATCHES • CLUB BADGES</h3>
+   </div>
+   <div class="package-body">
+    <p class="package-desc">Fixtures and team badges are displayed. Paid selections remain private.</p>
+    <div class="ticket-list" id="vip1Fixtures"></div>
+    <div class="ticket-note">🔒 Selections and booking code protected until payment verification.</div>
+   </div>
+  </article>
+ </div>
+</section>
+
+<!-- VIP 2 -->
+<section class="container" id="vip2">
+ <div class="section-head">
+  <div class="eyebrow">PREMIUM FIXED GAMES</div>
+  <h2>VIP 2 — FIXED GAMES</h2>
+  <p>Exclusive VIP ticket</p>
+ </div>
+
+ <div class="packages">
+  <article class="package">
+   <div class="package-head">
+    <small>VIP 2 • PREMIUM TICKET</small>
+    <h3>VIP 2 FIXED GAMES</h3>
+   </div>
+   <div class="package-body">
+    <span class="status on-sale">● ON SALE</span>
+    <div class="price">GH₵40</div>
+    <p class="package-desc">Get access to your VIP 2 fixed games after payment verification.</p>
+
+    <div class="package-details">
+     <div><b>Package</b><span>VIP 2 Fixed Games</span></div>
+     <div><b>Fixtures</b><span>2 Listed</span></div>
+     <div><b>Total Odds</b><span>32.31</span></div>
+     <div><b>Price</b><span>GH₵40</span></div>
+    </div>
+
+    <div class="notice">
+     🔒 Betting selections and booking code are locked until payment verification.
+    </div>
+
+    <a class="btn btn-red" href="https://paystack.shop/pay/-5y0qyoakx" target="_blank" rel="noopener">
+     BUY VIP 2 • GH₵40
+    </a>
+   </div>
+  </article>
+
+  <article class="package">
+   <div class="package-head">
+    <small>YOUR VIP 2 FIXTURES</small>
+    <h3>FIXTURES • CLUB BADGES</h3>
+   </div>
+   <div class="package-body">
+    <p class="package-desc">See the participating teams and their club badges.</p>
+    <div class="ticket-list" id="vip2Fixtures"></div>
+    <div class="ticket-note">🔒 Paid selections and booking code remain private.</div>
+   </div>
+  </article>
+ </div>
+</section>
+
+<!-- VVIP 3 -->
+<section class="container" id="vip3">
+ <div class="section-head">
+  <div class="eyebrow">EXCLUSIVE CORRECT SCORE TICKET</div>
+  <h2>VVIP 3 — FIXED CORRECT SCORE</h2>
+  <p>Premium correct-score package</p>
+ </div>
+
+ <div class="packages">
+  <article class="package">
+   <div class="package-head">
+    <small>VVIP 3 • CORRECT SCORE</small>
+    <h3>2-GAME CORRECT SCORE TICKET</h3>
+   </div>
+   <div class="package-body">
+    <span class="status on-sale">● ON SALE</span>
+    <div class="price">GH₵250</div>
+    <p class="package-desc">Exclusive fixed correct-score ticket.</p>
+
+    <div class="package-details">
+     <div><b>Package</b><span>VVIP 3 Correct Score</span></div>
+     <div><b>Fixtures</b><span>2 Correct Score Games</span></div>
+     <div><b>Selections</b><span>Locked</span></div>
+     <div><b>Price</b><span>GH₵250</span></div>
+    </div>
+
+    <div class="notice">
+     🔒 Correct-score selections and booking code are private.
+     Access is provided after payment verification.
+    </div>
+
+    <a class="btn btn-red" href="https://paystack.shop/pay/sdofh9gf46" target="_blank" rel="noopener">
+     BUY VVIP 3 • GH₵250
+    </a>
+   </div>
+  </article>
+
+  <article class="package">
+   <div class="package-head">
+    <small>VVIP 3 INFORMATION</small>
+    <h3>FIXED CORRECT SCORE</h3>
+   </div>
+   <div class="package-body">
+    <p class="package-desc">
+     Your two correct-score fixtures, selections and booking code are protected.
+    </p>
+    <div class="ticket-note">
+     🔒 VVIP 3 ticket details are released to verified subscribers.
+    </div>
+   </div>
+  </article>
+ </div>
+</section>
+
+<!-- PREVIOUS RESULTS -->
+<section class="container" id="results">
+ <div class="section-head">
+  <div class="eyebrow">PREVIOUS WINNING TICKET</div>
+  <h2>8 DECEMBER — WINNING RESULTS</h2>
+  <p>Previous ticket results.</p>
+ </div>
+
+ <div class="winner-box">
+  <div class="winner-top">
+   <h3>VIP TICKET • 8 DECEMBER</h3>
+   <span class="won-badge">✓ 13/13 WON</span>
+  </div>
+
+  <div class="winner-stats">
+   <div class="stat"><small>TOTAL GAMES</small><strong>13</strong></div>
+   <div class="stat"><small>TICKET STATUS</small><strong>WON ✓</strong></div>
+   <div class="stat"><small>PACKAGE</small><strong>VIP</strong></div>
+  </div>
+
+  <div class="result-list">
+   <div class="result"><div class="result-info"><div class="result-teams">Barcelona vs Man City</div><div class="result-pick">Over 8.5 Corners</div></div><span class="result-won">WON ✓</span></div>
+   <div class="result"><div class="result-info"><div class="result-teams">Bayern Munich vs Slavia</div><div class="result-pick">Home or Away (12)</div></div><span class="result-won">WON ✓</span></div>
+   <div class="result"><div class="result-info"><div class="result-teams">Man United vs Leipzig</div><div class="result-pick">Previous ticket selection</div></div><span class="result-won">WON ✓</span></div>
+   <div class="result"><div class="result-info"><div class="result-teams">Napoli vs Club Brugge</div><div class="result-pick">Home or Draw</div></div><span class="result-won">WON ✓</span></div>
+   <div class="result"><div class="result-info"><div class="result-teams">Aston Villa vs PSG</div><div class="result-pick">Away +0.5</div></div><span class="result-won">WON ✓</span></div>
+   <div class="result"><div class="result-info"><div class="result-teams">Roma vs Sporting</div><div class="result-pick">Sporting +3 Handicap</div></div><span class="result-won">WON ✓</span></div>
+   <div class="result"><div class="result-info"><div class="result-teams">AEK vs Galatasaray</div><div class="result-pick">Away +1</div></div><span class="result-won">WON ✓</span></div>
+   <div class="result"><div class="result-info"><div class="result-teams">Villarreal vs Sabah Masazir</div><div class="result-pick">Home (0:1)</div></div><span class="result-won">WON ✓</span></div>
+   <div class="result"><div class="result-info"><div class="result-teams">Viking vs Feyenoord</div><div class="result-pick">Away (0:2)</div></div><span class="result-won">WON ✓</span></div>
+   <div class="result"><div class="result-info"><div class="result-teams">Al Gharafa vs Al Nassr</div><div class="result-pick">Away & Over 1.5</div></div><span class="result-won">WON ✓</span></div>
+   <div class="result"><div class="result-info"><div class="result-teams">Al Ahli vs Shabab Al Ahli</div><div class="result-pick">Home/Away & Over 1.5</div></div><span class="result-won">WON ✓</span></div>
+   <div class="result"><div class="result-info"><div class="result-teams">West Ham vs Middlesbrough</div><div class="result-pick">Over 7.5 Corners</div></div><span class="result-won">WON ✓</span></div>
+   <div class="result"><div class="result-info"><div class="result-teams">Millwall vs Sheffield United</div><div class="result-pick">Away +1</div></div><span class="result-won">WON ✓</span></div>
+  </div>
+
+  <div class="ticket-note">REALKINGBHIM TIPS • PREVIOUS WINNING TICKET</div>
+ </div>
+</section>
+
+<!-- GALLERY -->
+<section class="container" id="gallery">
+ <div class="section-head">
+  <div class="eyebrow">OUR JOURNEY</div>
+  <h2>PREVIOUS WINNING TICKETS</h2>
+  <p>RealKingBhim Tips winning ticket gallery.</p>
+ </div>
+
+ <div class="gallery">
+  <img src="IMG_0547.jpeg" alt="Winning ticket 1" onclick="openImage(this)" onerror="this.style.display='none'">
+  <img src="IMG_0548.jpeg" alt="Winning ticket 2" onclick="openImage(this)" onerror="this.style.display='none'">
+  <img src="IMG_0549.jpeg" alt="Winning ticket 3" onclick="openImage(this)" onerror="this.style.display='none'">
+  <img src="IMG_0550.jpeg" alt="Winning ticket 4" onclick="openImage(this)" onerror="this.style.display='none'">
+  <img src="IMG_0551.jpeg" alt="Winning ticket 5" onclick="openImage(this)" onerror="this.style.display='none'">
+ </div>
+</section>
+
+<div class="lightbox" id="lightbox" onclick="closeImage()">
+ <button onclick="closeImage()">×</button>
+ <img id="lightboxImage" src="" alt="Winning ticket enlarged">
+</div>
+
+<!-- SUPPORT -->
+<section class="container" id="support">
+ <div class="support">
+  <h2>NEED HELP?</h2>
+  <p>For payment verification, booking code delivery and VIP enquiries, contact our admin.</p>
+  <a class="btn btn-gold" href="https://wa.me/233597529539" target="_blank" rel="noopener">
+   CHAT WITH ADMIN ON WHATSAPP
+  </a>
+ </div>
+</section>
+
+<footer>
+ © 2026 REALKINGBHIM TIPS. ALL RIGHTS RESERVED.
+ <br>VIP 1 • VIP 2 • VVIP 3
+</footer>
+
+<script>
+// ==================================
+// MATCH FIXTURES
+// ==================================
+
+const vip1Games = [
+ ["Palermo FC","US Cremonese"],
+ ["Verona","US Avellino"],
+ ["FC Andorra","Mallorca"],
+ ["Granada","Tenerife CD"],
+ ["Arsenal","Real Madrid"],
+ ["Borussia Dortmund","Inter"],
+ ["Liverpool","Porto"],
+ ["PSV Eindhoven","Atletico Madrid"],
+ ["Stuttgart","Lille"],
+ ["Lens","Bodoe/Glimt"],
+ ["LASK Linz","Fenerbahce Istanbul"],
+ ["Real Betis","Como 1907"],
+ ["Slovan Bratislava","Shakhtar Donetsk"],
+ ["Southampton","Burnley"],
+ ["SE Palmeiras SP","Deportivo Toluca FC"]
+];
+
+const vip2Games = [
+ ["SE Palmeiras SP","Deportivo Toluca FC"],
+ ["Palermo FC","US Cremonese"]
+];
+
+// ==================================
+// DISPLAY FIXTURES
+// ==================================
+
+function fixtureHTML(game,index,label){
+ const home=game[0];
+ const away=game[1];
+ const id="game"+index;
+
+ return `
+ <div class="fixture">
+  <div class="fixture-main">
+   <div class="teams">
+    <div class="team">
+     <img class="badge" id="${id}h" alt="${home} badge">
+     <span class="team-name">${home}</span>
+    </div>
+
+    <span class="vs">VS</span>
+
+    <div class="team">
+     <span class="team-name">${away}</span>
+     <img class="badge" id="${id}a" alt="${away} badge">
+    </div>
+   </div>
+   <div class="fixture-meta">${label} • SELECTION LOCKED</div>
+  </div>
+
+  <div class="fixture-lock">
+   <span class="lock-symbol">🔒</span><br>LOCKED
+  </div>
+ </div>`;
+}
+
+function displayFixtures(games,elementId,startIndex,label){
+ document.getElementById(elementId).innerHTML =
+  games.map((game,i)=>fixtureHTML(game,startIndex+i,label)).join("");
+}
+
+displayFixtures(vip1Games,"vip1Fixtures",0,"VIP 1");
+displayFixtures(vip2Games,"vip2Fixtures",100,"VIP 2");
+
+// ==================================
+// TEAM BADGE SYSTEM
+// ==================================
+
 const badgeCache = new Map();
 let badgeQueue = Promise.resolve();
 let lastBadgeRequest = 0;
 
+function cleanTeamName(name){
+ return String(name || "")
+  .toLowerCase()
+  .replace(/[^a-z0-9]/g,"");
+}
+
 function getBadge(teamName){
-  if(badgeCache.has(teamName)){
-    return badgeCache.get(teamName);
+ if(badgeCache.has(teamName)){
+  return badgeCache.get(teamName);
+ }
+
+ const task = badgeQueue.then(async()=>{
+  const wait = Math.max(
+   0,
+   2100 - (Date.now()-lastBadgeRequest)
+  );
+
+  if(wait>0){
+   await new Promise(resolve=>setTimeout(resolve,wait));
   }
 
-  const task = badgeQueue.then(async()=>{
-    const wait = Math.max(
-      0,
-      2100 - (Date.now() - lastBadgeRequest)
-    );
+  lastBadgeRequest=Date.now();
 
-    await new Promise(resolve=>setTimeout(resolve,wait));
-    lastBadgeRequest = Date.now();
+  const url =
+   "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t="
+   +encodeURIComponent(teamName);
 
-    const url =
-      "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t="
-      + encodeURIComponent(teamName);
+  const response=await fetch(url);
 
-    const response = await fetch(url);
-    if(!response.ok) throw new Error("Badge unavailable");
+  if(!response.ok){
+   throw new Error("Badge service unavailable");
+  }
 
-    const data = await response.json();
-    const teams = data.teams || [];
+  const data=await response.json();
+  const teams=data.teams || [];
 
-    const clean = s => String(s || "")
-      .toLowerCase().replace(/[^a-z0-9]/g,"");
+  const wanted=cleanTeamName(teamName);
 
-    const match = teams.find(
-      t => clean(t.strTeam) === clean(teamName)
-    );
+  const match=teams.find(team=>
+   cleanTeamName(team.strTeam)===wanted
+  );
 
-    return match && match.strBadge ? match.strBadge : null;
-  });
+  if(match && match.strBadge){
+   return match.strBadge;
+  }
 
-  badgeQueue = task.catch(()=>null);
-  badgeCache.set(teamName,task);
-  return task;
+  return null;
+ });
+
+ badgeQueue=task.catch(()=>null);
+ badgeCache.set(teamName,task);
+
+ return task;
 }
 
 async function loadBadge(teamName,imgId){
-  const img = document.getElementById(imgId);
-  if(!img)return;
+ const img=document.getElementById(imgId);
 
-  try{
-    const badgeUrl = await getBadge(teamName);
+ if(!img)return;
 
-    if(badgeUrl){
-      img.src = badgeUrl;
-      img.style.display = "block";
-      img.onerror = () => {
-        img.style.display = "none";
-      };
-    }
-  }catch(error){
-    console.log("Badge unavailable:",teamName);
+ try{
+  const badgeUrl=await getBadge(teamName);
+
+  if(!badgeUrl){
+   img.style.display="none";
+   return;
   }
+
+  img.onload=()=>{
+   img.style.display="block";
+  };
+
+  img.onerror=()=>{
+   img.style.display="none";
+  };
+
+  img.src=badgeUrl;
+
+ }catch(error){
+  console.log("Could not load badge:",teamName);
+  img.style.display="none";
+ }
 }
 
 function loadAllBadges(games,startIndex){
-  games.forEach((game,i)=>{
-    loadBadge(game[0],"game"+(startIndex+i)+"h");
-    loadBadge(game[1],"game"+(startIndex+i)+"a");
-  });
+ games.forEach((game,i)=>{
+  loadBadge(game[0],"game"+(startIndex+i)+"h");
+  loadBadge(game[1],"game"+(startIndex+i)+"a");
+ });
 }
+
+loadAllBadges(vip1Games,0);
+loadAllBadges(vip2Games,100);
+
+// ==================================
+// MOBILE NAVIGATION
+// ==================================
+
+function toggleMenu(){
+ document.getElementById("navigation").classList.toggle("open");
+}
+
+document.querySelectorAll("nav a").forEach(link=>{
+ link.addEventListener("click",()=>{
+  document.getElementById("navigation").classList.remove("open");
+ });
+});
+
+// ==================================
+// WINNING TICKET GALLERY
+// ==================================
+
+function openImage(img){
+ document.getElementById("lightboxImage").src=img.src;
+ document.getElementById("lightbox").style.display="flex";
+}
+
+function closeImage(){
+ document.getElementById("lightbox").style.display="none";
+ document.getElementById("lightboxImage").src="";
+}
+
+document.addEventListener("keydown",event=>{
+ if(event.key==="Escape"){
+  closeImage();
+ }
+});
+</script>
+
+</body>
+</html>
+
