@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,48 +8,62 @@
 *{box-sizing:border-box}
 :root{--red:#c90025;--gold:#d5ad45;--black:#111}
 body{margin:0;background:#f5f5f5;color:#222;font-family:Arial,sans-serif;font-size:12px}
-header{background:#111;color:white;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid var(--gold)}
+header{background:#111;color:white;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid var(--gold)}
 .brand{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:900}
-.logo{width:30px;height:30px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-size:16px}
-.menu{border:0;border-radius:4px;padding:8px 10px;background:var(--gold);font-size:11px;font-weight:bold}
-nav{display:none;background:#222;text-align:center;padding:9px}
-nav a{color:white;text-decoration:none;padding:7px;display:inline-block;font-size:11px}
-.hero{background:#171717;color:white;text-align:center;padding:20px 10px;border-bottom:3px solid var(--gold)}
-.hero h1{font-size:19px;color:var(--gold);margin:0 0 6px}
-.hero p{font-size:11px;margin:4px}
-.container{width:95%;max-width:850px;margin:16px auto}
-.package{background:white;border:1px solid #ddd;border-radius:8px;margin-bottom:17px;overflow:hidden;box-shadow:0 2px 7px #00000009}
-.package-head{padding:12px;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--gold);gap:8px}
+.logo{width:34px;height:34px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-size:19px;border:2px solid var(--gold)}
+.menu{border:0;border-radius:5px;padding:9px 12px;background:var(--gold);font-weight:bold}
+nav{display:none;background:#222;text-align:center;padding:10px}
+nav a{color:white;text-decoration:none;padding:8px;display:inline-block}
+.hero{background:linear-gradient(135deg,#111,#292020,#111);color:white;text-align:center;padding:27px 10px;border-bottom:4px solid var(--gold)}
+.hero h1{font-size:21px;color:var(--gold);margin:0 0 8px}
+.hero p{margin:5px;font-size:11px}
+.hero-badge{display:inline-block;margin-top:9px;padding:7px 14px;background:var(--red);border-radius:20px;font-weight:bold}
+.container{width:95%;max-width:850px;margin:17px auto}
+.section-title{text-align:center;font-size:17px;font-weight:900;margin:23px 0 12px;color:#171717}
+.package{background:white;border:1px solid #ddd;border-radius:9px;margin-bottom:17px;overflow:hidden;box-shadow:0 3px 12px #0000000c}
+.package-head{padding:13px;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--gold);gap:8px}
 .package-head h2{font-size:13px;margin:0}
-.price{font-size:16px;font-weight:900;color:var(--red);white-space:nowrap}
-.info{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;background:#fafafa;padding:9px 12px;font-size:10px;color:#555}
+.price{font-size:17px;font-weight:900;color:var(--red);white-space:nowrap}
+.info{display:flex;justify-content:space-between;gap:7px;flex-wrap:wrap;background:#fafafa;padding:10px 12px;font-size:10px;color:#555}
 .fixtures{padding:3px 12px}
-.fixture{padding:10px 0;border-bottom:1px solid #eee}
+.fixture{padding:11px 0;border-bottom:1px solid #eee}
 .fixture:last-child{border-bottom:0}
-.match{display:grid;grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr);align-items:center;gap:5px;width:100%}
+.match{display:grid;grid-template-columns:minmax(0,1fr) 25px minmax(0,1fr);align-items:center;gap:5px}
 .team{min-width:0;display:flex;align-items:center;gap:6px;font-size:11px;font-weight:bold}
 .team.home{justify-content:flex-start}
 .team.away{justify-content:flex-end;text-align:right}
-.team-name{display:block;min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.3}
-.badge-img{width:27px;height:27px;object-fit:contain;flex-shrink:0}
+.team-name{min-width:0;overflow-wrap:anywhere;line-height:1.3}
+.badge-img,.fallback-badge{width:29px;height:29px;object-fit:contain;flex-shrink:0}
+.fallback-badge{border-radius:50%;background:#171717;color:var(--gold);display:grid;place-items:center;font-size:9px;border:1px solid var(--gold)}
 .vs{text-align:center;font-size:9px;color:#999;font-weight:bold}
-.subscribe{margin:10px 12px 12px;padding:11px;background:#fff8e8;border:1px solid #ead9a9;border-radius:5px;text-align:center;font-size:11px;color:#444;line-height:1.5}
+.subscribe{margin:10px 12px 12px;padding:12px;background:#fff8e8;border:1px solid #ead9a9;border-radius:6px;text-align:center;font-size:11px;color:#444;line-height:1.6}
 .subscribe strong{color:#111}
-.buy{display:block;margin:0 12px 13px;padding:12px;background:var(--red);color:white;text-decoration:none;text-align:center;border-radius:5px;font-weight:bold;font-size:12px}
-.note{text-align:center;font-size:9px;color:#888;padding:0 8px 11px}
-.watermark{text-align:center;color:#aaa;font-size:10px;letter-spacing:2px;font-weight:bold;padding:10px}
-.support{background:#171717;color:white;text-align:center;padding:22px 12px;margin-top:20px}
+.buy{display:block;margin:0 12px 13px;padding:13px;background:var(--red);color:white;text-decoration:none;text-align:center;border-radius:5px;font-weight:bold;font-size:12px}
+.note{text-align:center;font-size:9px;color:#888;padding:0 8px 12px}
+.free-card{border:2px solid #168b48}
+.free-head{background:#168b48;color:white;padding:14px;display:flex;justify-content:space-between;align-items:center}
+.free-head h2{margin:0;font-size:15px}
+.free-selection{font-size:10px;color:#168b48;font-weight:bold;margin-top:6px}
+.free-code{margin:12px;padding:13px;background:#eaf8ef;border:1px dashed #168b48;border-radius:6px;text-align:center}
+.free-code strong{font-size:18px;letter-spacing:2px;color:#116c39}
+.copy-btn{border:0;background:#168b48;color:white;padding:10px 17px;border-radius:5px;font-weight:bold;margin-top:9px}
+.vip-group{background:linear-gradient(135deg,#171717,#30230e);color:white;border:2px solid var(--gold);border-radius:10px;padding:20px 14px;text-align:center;margin:22px 0}
+.vip-group h2{color:var(--gold);font-size:19px;margin:0 0 8px}
+.vip-group .group-price{font-size:27px;font-weight:900;color:white;margin:10px}
+.vip-group p{font-size:11px;line-height:1.7}
+.group-btn{display:block;background:var(--gold);color:#111;text-decoration:none;padding:14px;border-radius:6px;font-weight:900;margin-top:13px}
+.support{background:#171717;color:white;text-align:center;padding:23px 12px;margin-top:20px}
 .support h2{font-size:15px;color:var(--gold);margin:0 0 8px}
 .support p{font-size:11px}
-.contact-btn{display:inline-block;margin-top:8px;background:#168b48;color:white;text-decoration:none;padding:12px 20px;border-radius:6px;font-weight:bold;font-size:12px}
-footer{background:#080808;color:#aaa;text-align:center;padding:12px;font-size:10px}
-.floating-contact{position:fixed;right:13px;bottom:15px;z-index:50;background:#168b48;color:white;text-decoration:none;padding:12px 15px;border-radius:30px;font-weight:bold;font-size:11px;box-shadow:0 3px 12px #0004}
+.contact-btn{display:inline-block;margin-top:8px;background:#168b48;color:white;text-decoration:none;padding:12px 20px;border-radius:6px;font-weight:bold}
+.watermark{text-align:center;color:#aaa;font-size:10px;letter-spacing:2px;font-weight:bold;padding:15px}
+footer{background:#080808;color:#aaa;text-align:center;padding:14px;font-size:10px}
+.floating-contact{position:fixed;right:13px;bottom:15px;z-index:50;background:#168b48;color:white;text-decoration:none;padding:12px 15px;border-radius:30px;font-weight:bold;box-shadow:0 3px 12px #0004}
 @media(max-width:380px){
  .brand{font-size:12px}
- .package-head h2{font-size:12px}
  .team{font-size:10px;gap:4px}
- .badge-img{width:23px;height:23px}
- .match{grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr)}
+ .badge-img,.fallback-badge{width:24px;height:24px}
+ .match{grid-template-columns:minmax(0,1fr) 19px minmax(0,1fr)}
 }
 </style>
 </head>
@@ -65,59 +78,67 @@ footer{background:#080808;color:#aaa;text-align:center;padding:12px;font-size:10
  <a href="#vip1">VIP 1</a>
  <a href="#vip2">VIP 2</a>
  <a href="#vvip3">VVIP 3</a>
+ <a href="#free">FREE GAMES</a>
+ <a href="#vipgroup">JOIN VIP GROUP</a>
  <a href="#support">CONTACT</a>
 </nav>
 
 <section class="hero">
  <h1>REALKINGBHIM FIXED GAMES</h1>
- <p>Premium Football Predictions</p>
- <p>Quality selections for subscribers</p>
+ <p>PREMIUM FOOTBALL PREDICTIONS</p>
+ <p>Quality selections • Smart predictions • Winning together</p>
+ <div class="hero-badge">⚽ 13 DECEMBER 2026 ⚽</div>
 </section>
 
 <main class="container">
 
+<div class="section-title">👑 PREMIUM VIP PACKAGES 👑</div>
+
+<!-- VIP 1 -->
 <section class="package" id="vip1">
  <div class="package-head">
-  <h2>🎄 VIP 1 CHRISTMAS OSP</h2>
+  <h2>🔥 VIP 1 FIXED GAMES</h2>
   <div class="price">GH₵25</div>
  </div>
  <div class="info">
-  <span>12 Matches</span>
-  <span>Total Odds: 29.00</span>
+  <span>11 Matches</span>
   <span>VIP Package</span>
+  <span>13 December</span>
  </div>
  <div class="fixtures" id="vip1Fixtures"></div>
  <div class="subscribe">
   <strong>VIP 1 SUBSCRIPTION</strong><br>
-  Subscribe to receive the complete selections and booking details.
+  Subscribe to unlock the complete selections, odds and booking code.
  </div>
  <a class="buy" href="https://paystack.shop/pay/p5tgcalrh1" target="_blank" rel="noopener">
   SUBSCRIBE TO VIP 1 — GH₵25
  </a>
- <div class="note">Christmas OSP • Payment verification required</div>
+ <div class="note">Payment verification required to access paid selections.</div>
 </section>
 
+<!-- VIP 2 -->
 <section class="package" id="vip2">
  <div class="package-head">
   <h2>🔥 VIP 2 FIXED GAMES</h2>
   <div class="price">GH₵40</div>
  </div>
  <div class="info">
-  <span>14 Matches</span>
-  <span>Total Odds: 70.65</span>
+  <span>15 Matches</span>
   <span>VIP Package</span>
+  <span>13 December</span>
  </div>
  <div class="fixtures" id="vip2Fixtures"></div>
  <div class="subscribe">
   <strong>VIP 2 SUBSCRIPTION</strong><br>
-  Subscribe to receive the complete selections and booking details.
+  Subscribe to unlock the complete selections, odds and booking code.
  </div>
  <a class="buy" href="https://paystack.shop/pay/-5y0qyoakx" target="_blank" rel="noopener">
   SUBSCRIBE TO VIP 2 — GH₵40
  </a>
- <div class="note">VIP 2 • Payment verification required</div>
+ <div class="note">Payment verification required to access paid selections.</div>
 </section>
 
+<!-- VVIP 3 -->
 <section class="package" id="vvip3">
  <div class="package-head">
   <h2>👑 VVIP 3 CORRECT SCORE</h2>
@@ -126,28 +147,62 @@ footer{background:#080808;color:#aaa;text-align:center;padding:12px;font-size:10
  <div class="info">
   <span>2 Matches</span>
   <span>Correct Score</span>
-  <span>VVIP Package</span>
+  <span>13 December</span>
  </div>
  <div class="fixtures" id="vvip3Fixtures"></div>
  <div class="subscribe">
   <strong>VVIP 3 SUBSCRIPTION</strong><br>
-  Subscribe to receive the correct scores and booking details.
+  Subscribe to unlock the correct scores and booking code.
  </div>
  <a class="buy" href="https://paystack.shop/pay/sdofh9gf46" target="_blank" rel="noopener">
   SUBSCRIBE TO VVIP 3 — GH₵250
  </a>
- <div class="note">Fixed Correct Score • Payment verification required</div>
+ <div class="note">Payment verification required to access paid selections.</div>
 </section>
 
-<div class="watermark">REALKINGBHIM TIPS</div>
+<!-- VIP GROUP -->
+<section class="vip-group" id="vipgroup">
+ <h2>👑 JOIN REALKINGBHIM VIP GROUP 👑</h2>
+ <div class="group-price">GH₵100</div>
+ <strong>2 MONTHS MEMBERSHIP</strong>
+ <p>Get access to our VIP group and premium fixed games.<br>
+ Payment verification is required before the admin adds you to the group.</p>
+ <a class="group-btn" href="https://paystack.shop/pay/ifnkjy93om" target="_blank" rel="noopener">
+  🔥 JOIN VIP GROUP — PAY GH₵100
+ </a>
+ <p>After payment, contact the admin with your payment confirmation.</p>
+</section>
+
+<!-- FREE GAMES -->
+<div class="section-title" id="free">🟢 TODAY'S FREE GAMES 🟢</div>
+<section class="package free-card">
+ <div class="free-head">
+  <h2>⚽ FREE FOOTBALL TICKET</h2>
+  <strong>FREE</strong>
+ </div>
+ <div class="info">
+  <span>6 Matches</span>
+  <span>13 December 2026</span>
+  <span>Free Access</span>
+ </div>
+ <div class="fixtures" id="freeFixtures"></div>
+ <div class="free-code">
+  <div>FREE BOOKING CODE</div>
+  <strong id="freeCode">AVDR9F</strong><br>
+  <button class="copy-btn" onclick="copyFreeCode()">COPY FREE CODE</button>
+ </div>
+ <div class="note">Free games are available to everyone. No payment required.</div>
+</section>
+
+<div class="watermark">REALKINGBHIM TIPS • FIXED GAMES • 2026</div>
 </main>
 
 <section class="support" id="support">
  <h2>CONTACT REALKINGBHIM DIRECTLY</h2>
- <p>Have questions about a package or your subscription?</p>
+ <p>Need help with payment, subscription or VIP group registration?</p>
  <p>WhatsApp: 0597529539</p>
- <a class="contact-btn" href="https://wa.me/233597529539?text=Hello%20Realkingbhim%20Tips%2C%20I%20want%20to%20make%20an%20enquiry%20about%20a%20subscription." target="_blank" rel="noopener">
-  CHAT WITH ME ON WHATSAPP
+ <a class="contact-btn" href="https://wa.me/233597529539?text=Hello%20Realkingbhim%20Tips%2C%20I%20need%20assistance." target="_blank" rel="noopener">
+  CHAT WITH ADMIN ON WHATSAPP
  </a>
 </section>
 
@@ -163,29 +218,36 @@ function toggleMenu(){
  nav.style.display=nav.style.display==="block"?"none":"block";
 }
 
-/* Football club badge IDs where available */
+/* Known football-data.org club badge IDs.
+   Other clubs receive a custom initials badge. */
 const badgeIds={
- "Liverpool":64,
- "Leeds United":341,
- "Fulham":63,
- "Brentford":402,
- "Newcastle United":67,
- "Manchester City":65,
- "Chelsea":61,
- "Borussia Dortmund":4,
- "Augsburg":16,
- "RB Leipzig":721,
- "PSG":524,
- "Nice":522,
- "Lens":546,
- "Sporting CP":498,
- "VfB Stuttgart":10,
- "Union Berlin":28,
- "Strasbourg":576,
- "West Ham United":563,
- "Bristol City":387,
- "Cardiff City":715,
- "Southampton":340
+ "Atletico Madrid":78,
+ "Valencia":95,
+ "Arsenal":57,
+ "Bournemouth":1044,
+ "Brighton":397,
+ "Everton":62,
+ "Sunderland AFC":71,
+ "Nottingham Forest":351,
+ "Inter":108,
+ "Torino":586,
+ "Fenerbahce Istanbul": a,
+ "Rennes":529,
+ "Monaco":548,
+ "Aston Villa":58,
+ "Bayern Munich":5,
+ "Fiorentina":99,
+ "Real Sociedad":92,
+ "Bayer Leverkusen":3,
+ "Crystal Palace":354,
+ "Man Utd":66,
+ "Napoli":113,
+ "AC Milan":98,
+ "Lazio":110,
+ "Roma":100,
+ "Lorient":525,
+ "Lille":521,
+ "Ajax":678
 };
 
 function initials(name){
@@ -201,22 +263,22 @@ function makeTeam(team,side){
  img.className="badge-img";
  img.alt=team+" badge";
 
- if(badgeIds[team]){
-  img.src="https://crests.football-data.org/"+badgeIds[team]+".png";
+ const badgeId=badgeIds[team];
+
+ if(badgeId){
+  img.src="https://crests.football-data.org/"+badgeId+".png";
  }else{
   img.style.display="none";
  }
 
  img.onerror=function(){
-  img.onerror=null;
   img.style.display="none";
   const fallback=document.createElement("span");
+  fallback.className="fallback-badge";
   fallback.textContent=initials(team);
-  fallback.style.cssText=
-   "width:25px;height:25px;min-width:25px;border-radius:50%;"+
-   "background:#111;color:#d6ad45;display:grid;"+
-   "place-items:center;font-size:9px;font-weight:bold";
-  img.insertAdjacentElement("afterend",fallback);
+  if(!div.querySelector(".fallback-badge")){
+   img.insertAdjacentElement("afterend",fallback);
+  }
  };
 
  const name=document.createElement("span");
@@ -228,75 +290,115 @@ function makeTeam(team,side){
  }else{
   div.append(img,name);
  }
+
+ if(!badgeId){
+  const fallback=document.createElement("span");
+  fallback.className="fallback-badge";
+  fallback.textContent=initials(team);
+  div.insertBefore(fallback,name);
+ }
+
  return div;
 }
 
-/* Display every fixture with team names only.
-   No individual selections, odds or lock messages. */
-function renderFixtures(id,fixtures){
+function renderFixtures(id,fixtures,showSelections=false){
  const target=document.getElementById(id);
+
  fixtures.forEach(f=>{
   const row=document.createElement("div");
   row.className="fixture";
+
   const match=document.createElement("div");
   match.className="match";
+
   const vs=document.createElement("span");
   vs.className="vs";
   vs.textContent="VS";
+
   match.append(
    makeTeam(f.home,"home"),
    vs,
    makeTeam(f.away,"away")
   );
+
   row.append(match);
+
+  if(showSelections){
+   const details=document.createElement("div");
+   details.className="free-selection";
+   details.textContent=f.selection+" • Odds @ "+f.odds;
+   row.append(details);
+  }
+
   target.append(row);
  });
 }
 
-/* VIP 1 — all 12 matches */
+/* VIP 1 — paid selections and code remain private */
 const vip1=[
- {home:"Liverpool",away:"Leeds United"},
- {home:"Fulham",away:"Brentford"},
- {home:"Ipswich Town",away:"Newcastle United"},
- {home:"Manchester City",away:"Chelsea"},
- {home:"Malaga CF",away:"Barcelona"},
- {home:"Real Betis",away:"Racing Santander"},
- {home:"Como 1907",away:"Bologna"},
- {home:"Borussia Dortmund",away:"Augsburg"},
- {home:"FC Cologne",away:"RB Leipzig"},
- {home:"PSG",away:"Paris FC"},
- {home:"Nice",away:"Lens"},
- {home:"Gil Vicente Barcelos",away:"Sporting CP"}
+ {home:"Caykur Rizespor",away:"Istanbul BB"},
+ {home:"Lorient",away:"Lille"},
+ {home:"Atromitos Athinon",away:"Olympiacos"},
+ {home:"Heart of Midlothian FC",away:"Motherwell FC"},
+ {home:"Moreirense FC",away:"FC Famalicao"},
+ {home:"Fenerbahce Istanbul",away:"Trabzonspor"},
+ {home:"Slavia Prague",away:"FC Slovan Liberec"},
+ {home:"Yellow-Red KV Mechelen",away:"Union Gilloise"},
+ {home:"Mallorca",away:"Burgos CF"},
+ {home:"Ajax",away:"SC Cambuur"},
+ {home:"Valladolid",away:"Tenerife CD"}
 ];
 
-/* VIP 2 — all 14 matches */
+/* VIP 2 — paid selections and code remain private */
 const vip2=[
- {home:"Liverpool",away:"Leeds United"},
- {home:"Ipswich Town",away:"Newcastle United"},
- {home:"Manchester City",away:"Chelsea"},
- {home:"Borussia Dortmund",away:"Augsburg"},
- {home:"FC Cologne",away:"RB Leipzig"},
- {home:"VfB Stuttgart",away:"Union Berlin"},
- {home:"PSG",away:"Paris FC"},
- {home:"Angers",away:"Strasbourg"},
- {home:"Gil Vicente Barcelos",away:"Sporting CP"},
- {home:"Utrecht",away:"Fortuna Sittard"},
- {home:"Al-Ettifaq FC",away:"Al-Hazm"},
- {home:"Al Nassr",away:"Al-Shabab"},
- {home:"West Ham United",away:"Bristol City"},
- {home:"Cardiff City",away:"Southampton"}
+ {home:"Atletico Madrid",away:"Valencia"},
+ {home:"Arsenal",away:"Bournemouth"},
+ {home:"Brighton",away:"Everton"},
+ {home:"Sunderland AFC",away:"Nottingham Forest"},
+ {home:"Inter",away:"Torino"},
+ {home:"Fenerbahce Istanbul",away:"Trabzonspor"},
+ {home:"Rennes",away:"Monaco"},
+ {home:"Coventry City",away:"Aston Villa"},
+ {home:"Hoffenheim",away:"Bayern Munich"},
+ {home:"Parma Calcio",away:"Fiorentina"},
+ {home:"Real Sociedad",away:"Getafe"},
+ {home:"Werder Bremen",away:"Bayer Leverkusen"},
+ {home:"Crystal Palace",away:"Man Utd"},
+ {home:"Napoli",away:"AC Milan"},
+ {home:"Lyon",away:"Marseille"}
 ];
 
-/* VVIP 3 — 2 correct-score matches */
+/* VVIP 3 — correct scores stay private */
 const vvip3=[
- {home:"Al-Ettifaq FC",away:"Al-Hazm"},
- {home:"Cardiff City",away:"Southampton"}
+ {home:"CS Cartagines",away:"Sporting FC"},
+ {home:"Independiente Santa",away:"CA Bucaramanga"}
+];
+
+/* FREE GAMES — selections, odds and code are public */
+const freeGames=[
+ {home:"Lazio",away:"Roma",selection:"Home (+1.5)",odds:"1.30"},
+ {home:"Atletico Madrid",away:"Valencia",selection:"Over 1.5",odds:"1.25"},
+ {home:"Arsenal",away:"Bournemouth",selection:"Over 2",odds:"1.37"},
+ {home:"Brighton",away:"Everton",selection:"Over 8.5 Corners",odds:"1.41"},
+ {home:"Inter",away:"Torino",selection:"Home",odds:"1.30"},
+ {home:"Lorient",away:"Lille",selection:"Away",odds:"2.59"}
 ];
 
 renderFixtures("vip1Fixtures",vip1);
 renderFixtures("vip2Fixtures",vip2);
 renderFixtures("vvip3Fixtures",vvip3);
+renderFixtures("freeFixtures",freeGames,true);
+
+function copyFreeCode(){
+ const code=document.getElementById("freeCode").textContent;
+ if(navigator.clipboard && window.isSecureContext){
+  navigator.clipboard.writeText(code).then(()=>{
+   alert("Free booking code copied: "+code);
+  }).catch(()=>alert("Your free code is: "+code));
+ }else{
+  alert("Your free booking code is: "+code);
+ }
+}
 </script>
 </body>
 </html>
-
