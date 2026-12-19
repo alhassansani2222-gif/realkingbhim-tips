@@ -22,29 +22,29 @@ nav a{display:inline-block;color:white;text-decoration:none;padding:8px}
 .container{width:95%;max-width:850px;margin:17px auto}
 .section-title{text-align:center;font-size:16px;font-weight:900;margin:23px 0 12px}
 .package{background:white;border:1px solid #ddd;border-radius:9px;margin-bottom:18px;overflow:hidden;box-shadow:0 3px 12px #00000012}
-.package-head{padding:13px;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--gold)}
+.package-head{padding:13px;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--gold);gap:8px}
 .package-head h2{font-size:13px;margin:0}
-.price{font-size:17px;font-weight:900;color:var(--red)}
+.price{font-size:17px;font-weight:900;color:var(--red);white-space:nowrap}
 .info{display:flex;justify-content:space-between;gap:7px;flex-wrap:wrap;background:#fafafa;padding:10px 12px;font-size:10px;color:#555}
 .fixtures{padding:3px 12px}
 .fixture{padding:11px 0;border-bottom:1px solid #eee}
 .fixture:last-child{border-bottom:0}
-.match{display:grid;grid-template-columns:minmax(0,1fr) 23px minmax(0,1fr);align-items:center;gap:5px}
-.team{min-width:0;display:flex;align-items:center;gap:6px;font-size:11px;font-weight:bold}
-.team.home{justify-content:flex-start}
-.team.away{justify-content:flex-end;text-align:right}
-.team-name{min-width:0;overflow-wrap:anywhere;line-height:1.3}
-.badge-img,.fallback-badge{width:29px;height:29px;min-width:29px;object-fit:contain;flex-shrink:0}
-.fallback-badge{border-radius:50%;background:#171717;color:var(--gold);border:1px solid var(--gold);display:grid;place-items:center;font-size:9px}
+.match{display:grid;grid-template-columns:minmax(0,1fr) 25px minmax(0,1fr);align-items:center;gap:5px}
+.team{min-width:0;font-size:11px;font-weight:bold;line-height:1.4;overflow-wrap:anywhere}
+.team.home{text-align:left}
+.team.away{text-align:right}
 .vs{text-align:center;font-size:9px;color:#999;font-weight:bold}
+.pick{font-size:10px;color:#555;margin-top:5px;text-align:center}
+.locked{background:#fff8e8;border:1px solid #ead9a9;border-radius:6px;padding:12px;margin:12px;text-align:center;line-height:1.7}
+.locked strong{color:var(--red)}
 .subscribe{margin:11px 12px;padding:12px;background:#fff8e8;border:1px solid #ead9a9;border-radius:6px;text-align:center;line-height:1.6}
 .buy{display:block;margin:0 12px 13px;padding:13px;background:var(--red);color:white;text-decoration:none;text-align:center;border-radius:5px;font-weight:bold}
 .note{text-align:center;font-size:9px;color:#888;padding:0 8px 12px}
-.inactive{margin:12px;padding:15px;background:#f7f7f7;border:1px dashed #bbb;text-align:center;font-weight:bold;color:#777;border-radius:6px}
 .vip-group{background:linear-gradient(135deg,#171717,#34230d);color:white;border:2px solid var(--gold);border-radius:10px;padding:20px 14px;text-align:center;margin:22px 0}
 .vip-group h2{color:var(--gold);font-size:19px}
 .group-price{font-size:29px;font-weight:900}
 .group-btn{display:block;background:var(--gold);color:#111;text-decoration:none;padding:14px;border-radius:6px;font-weight:900;margin-top:13px}
+.group-contact{display:block;background:#168b48;color:white;text-decoration:none;padding:13px;border-radius:6px;font-weight:900;margin-top:9px}
 .history-card{background:white;border:1px solid #ddd;border-radius:8px;margin:10px 0;padding:11px}
 .history-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:9px}
 .won{background:#168b48;color:white;padding:5px 9px;border-radius:4px;font-weight:900;font-size:10px}
@@ -60,9 +60,8 @@ footer{background:#080808;color:#aaa;text-align:center;padding:14px;font-size:10
 .contact-btn{display:inline-block;background:#168b48;color:white;text-decoration:none;padding:12px 20px;border-radius:6px;font-weight:bold}
 @media(max-width:380px){
  .brand{font-size:12px}
- .team{font-size:10px;gap:4px}
- .badge-img,.fallback-badge{width:24px;height:24px;min-width:24px}
- .match{grid-template-columns:minmax(0,1fr) 19px minmax(0,1fr)}
+ .team{font-size:10px}
+ .match{grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr)}
 }
 </style>
 </head>
@@ -76,7 +75,9 @@ footer{background:#080808;color:#aaa;text-align:center;padding:14px;font-size:10
 <nav id="nav">
  <a href="#vip1">VIP 1</a>
  <a href="#vip2">VIP 2</a>
- <a href="#vvip3">VVIP 3</a>
+ <a href="#vip3">VIP 3</a>
+ <a href="#supreme">SUPREME VIP</a>
+ <a href="#free">FREE GAMES</a>
  <a href="#vipgroup">JOIN VIP GROUP</a>
  <a href="#history">WINNING TICKETS</a>
 </nav>
@@ -85,84 +86,149 @@ footer{background:#080808;color:#aaa;text-align:center;padding:14px;font-size:10
  <h1>REALKINGBHIM FIXED GAMES</h1>
  <p>PREMIUM FOOTBALL • BASKETBALL • TENNIS PREDICTIONS</p>
  <p>Quality selections • Smart predictions</p>
- <span>⚽ 14 DECEMBER 2026 ⚽</span>
+ <span>⚽ 19 DECEMBER 2026 ⚽</span>
 </section>
 
 <main class="container">
 
 <div class="section-title">👑 PREMIUM VIP PACKAGES 👑</div>
 
+<!-- VIP 1 -->
 <section class="package" id="vip1">
  <div class="package-head">
   <h2>🔥 VIP 1 FIXED GAMES</h2>
-  <div class="price">GH₵25</div>
+  <div class="price">GH₵20</div>
  </div>
  <div class="info">
-  <span>9 Matches</span><span>14 December</span><span>Total Odds: 32.00</span>
+  <span>11 Matches</span>
+  <span>19 December</span>
+  <span>Total Odds: 20.65</span>
  </div>
  <div class="fixtures" id="vip1Fixtures"></div>
- <div class="subscribe">
-  <b>VIP 1 SUBSCRIPTION</b><br>
-  Subscribe to unlock complete selections, odds and booking code.
+ <div class="locked">
+  🔒 <strong>VIP 1 SELECTIONS LOCKED</strong><br>
+  Purchase to receive the complete selections, odds and booking code.
  </div>
- <a class="buy" href="https://paystack.shop/pay/p5tgcalrh1" target="_blank" rel="noopener">SUBSCRIBE TO VIP 1 — GH₵25</a>
+ <div class="subscribe">
+  <b>VIP 1 CHRISTMAS SPECIAL</b><br>
+  Get today's premium fixed games for just GH₵20.
+ </div>
+ <a class="buy" href="https://paystack.shop/pay/p5tgcalrh1" target="_blank" rel="noopener">🔥 SUBSCRIBE TO VIP 1 — GH₵20</a>
  <div class="note">Payment verification required.</div>
 </section>
 
+<!-- VIP 2 -->
 <section class="package" id="vip2">
  <div class="package-head">
   <h2>🔥 VIP 2 FIXED GAMES</h2>
   <div class="price">GH₵40</div>
  </div>
  <div class="info">
-  <span>10 Matches</span><span>14 December</span><span>Total Odds: 102.03</span>
+  <span>12 Matches</span>
+  <span>19 December</span>
+  <span>Total Odds: 67.41</span>
  </div>
  <div class="fixtures" id="vip2Fixtures"></div>
- <div class="subscribe">
-  <b>VIP 2 SUBSCRIPTION</b><br>
-  Subscribe to unlock complete selections, odds and booking code.
+ <div class="locked">
+  🔒 <strong>VIP 2 SELECTIONS LOCKED</strong><br>
+  Purchase to receive the complete selections, odds and booking code.
  </div>
- <a class="buy" href="https://paystack.shop/pay/-5y0qyoakx" target="_blank" rel="noopener">SUBSCRIBE TO VIP 2 — GH₵40</a>
+ <div class="subscribe">
+  <b>VIP 2 PREMIUM PACKAGE</b><br>
+  Get today's VIP 2 fixed games for GH₵40.
+ </div>
+ <a class="buy" href="https://paystack.shop/pay/-5y0qyoakx" target="_blank" rel="noopener">🔥 SUBSCRIBE TO VIP 2 — GH₵40</a>
  <div class="note">Payment verification required.</div>
 </section>
 
-<section class="package" id="vvip3">
+<!-- VIP 3 -->
+<section class="package" id="vip3">
  <div class="package-head">
-  <h2>👑 VVIP 3 CORRECT SCORE</h2>
+  <h2>👑 VIP 3 CORRECT SCORE</h2>
   <div class="price">GH₵250</div>
  </div>
  <div class="info">
-  <span>Correct Score</span><span>14 December</span><span>Inactive Today</span>
+  <span>2 Correct Scores</span>
+  <span>19 December</span>
+  <span>Total Odds: 175.00</span>
  </div>
- <div class="inactive">VVIP 3 WILL STAY INACTIVE FOR TODAY.</div>
- <div class="note">Previous VVIP 3 winning results are displayed below.</div>
+ <div class="fixtures" id="vip3Fixtures"></div>
+ <div class="locked">
+  🔒 <strong>VIP 3 CORRECT SCORE LOCKED</strong><br>
+  Purchase to unlock today's correct-score selections and booking code.
+ </div>
+ <a class="buy" href="https://paystack.shop/pay/sdofh9gf46" target="_blank" rel="noopener">👑 SUBSCRIBE TO VIP 3 — GH₵250</a>
+ <div class="note">Payment verification required.</div>
 </section>
 
+<!-- SUPREME VIP -->
+<section class="package" id="supreme">
+ <div class="package-head">
+  <h2>💎 SUPREME VIP</h2>
+  <div class="price">GH₵35</div>
+ </div>
+ <div class="info">
+  <span>9 Matches</span>
+  <span>19 December</span>
+  <span>Total Odds: 91.28</span>
+ </div>
+ <div class="fixtures" id="supremeFixtures"></div>
+ <div class="locked">
+  🔒 <strong>SUPREME VIP SELECTIONS LOCKED</strong><br>
+  Basketball, tennis and table tennis selections.<br>
+  Purchase to unlock the full selections and booking code.
+ </div>
+ <a class="buy" href="https://paystack.shop/pay/8yuvw5h4-i" target="_blank" rel="noopener">💎 GET SUPREME VIP — GH₵35</a>
+ <div class="note">Payment verification required.</div>
+</section>
+
+<!-- FREE GAMES -->
+<section class="package" id="free">
+ <div class="package-head">
+  <h2>🎁 TODAY'S FREE GAMES</h2>
+  <div class="price" style="color:#168b48">FREE</div>
+ </div>
+ <div class="info">
+  <span>7 Matches</span>
+  <span>19 December</span>
+  <span>Total Odds: 6.14</span>
+ </div>
+ <div class="fixtures" id="freeFixtures"></div>
+ <div class="subscribe">
+  <b>🎉 FREE BOOKING CODE</b><br>
+  <span style="font-size:20px;font-weight:900;color:#168b48;letter-spacing:2px">BPEL2J</span>
+  <br>Enjoy today's free selections. Good luck!
+ </div>
+ <button class="buy" onclick="copyFreeCode()">📋 COPY FREE BOOKING CODE</button>
+ <div class="note" id="copyMessage">Free games available to everyone.</div>
+</section>
+
+<!-- VIP GROUP -->
 <section class="vip-group" id="vipgroup">
  <h2>👑 JOIN REALKINGBHIM VIP GROUP 👑</h2>
  <div class="group-price">GH₵100</div>
  <b>2 MONTHS MEMBERSHIP</b>
- <p>Get access to our VIP group and premium fixed games.</p>
- <p>Payment verification is required before the admin adds you.</p>
- <a class="group-btn" href="https://paystack.shop/pay/ifnkjy93om" target="_blank" rel="noopener">🔥 JOIN VIP GROUP — PAY GH₵100</a>
+ <p>Join our premium VIP community and get access to exclusive updates and predictions.</p>
+ <p>After payment, contact admin on WhatsApp and send your payment proof. The admin will verify and add you to the group.</p>
+ <a class="group-btn" href="https://paystack.shop/pay/ifnkjy93om" target="_blank" rel="noopener">🔥 PAY GH₵100 — JOIN VIP GROUP</a>
+ <a class="group-contact" href="https://wa.me/233597529539?text=Hello%20Admin%2C%20I%20have%20paid%20GH%E2%82%B5100%20for%20the%20VIP%20Group.%20Please%20verify%20my%20payment%20and%20add%20me." target="_blank" rel="noopener">CONTACT ADMIN AFTER PAYMENT</a>
 </section>
 
-<div class="section-title" id="history">🏆 VIP 2 — WINNING TICKET 🏆</div>
+<!-- PREVIOUS WINNING RECORDS -->
+<div class="section-title" id="history">🏆 VIP 2 — PREVIOUS WINNING TICKETS 🏆</div>
 <div id="vip2Wins"></div>
 
-<div class="section-title">👑 VVIP 3 — CORRECT SCORE WINS</div>
+<div class="section-title">👑 VVIP 3 — PREVIOUS CORRECT SCORE WINS</div>
 <div id="vvip3Wins"></div>
 
 <div class="section-title">📊 VIP 2 — FINAL SCORES</div>
 <div class="package" style="padding:8px 12px" id="finalScores"></div>
 
 <div class="watermark">REALKINGBHIM TIPS • FIXED GAMES • 2026</div>
-
 </main>
 
 <footer>© 2026 REALKINGBHIM TIPS. All Rights Reserved.</footer>
 
-<!-- CONTACT ADMIN IS KEPT AT THE VERY BOTTOM -->
 <section class="support" id="support">
  <h2>CONTACT REALKINGBHIM DIRECTLY</h2>
  <p>WhatsApp: 0597529539</p>
@@ -175,122 +241,126 @@ function toggleMenu(){
  nav.style.display=nav.style.display==="block"?"none":"block";
 }
 
-/* Team badges are matched by team name.
-   If an exact club badge is unavailable, that team's own initials appear. */
-const aliases={
- "Atalanta BC":"Atalanta",
- "Besiktas":"Beşiktaş",
- "Celta Vigo":"Celta",
- "Queens NC Royals":"Queens (NC) Royals",
- "GS Lavriou":"GS Lavrio",
- "Hapoel Lev Jerusalem":"Hapoel Jerusalem",
- "Hapoel Beer Sheva":"Hapoel Be'er Sheva",
- "NK Lokomotiva Zagreb":"Lokomotiva Zagreb",
- "GNK Dinamo Zagreb":"Dinamo Zagreb",
- "BK Nova Hut Ostrava":"BK Nová Huť Ostrava"
-};
+function makeMatch(home,away,pick){
+ const row=document.createElement("div");
+ row.className="fixture";
 
-function initials(name){
- return name.split(/[\s,]+/).filter(Boolean).slice(0,2)
- .map(w=>w[0]).join("").toUpperCase();
-}
+ const match=document.createElement("div");
+ match.className="match";
 
-function makeTeam(team,side){
- const div=document.createElement("div");
- div.className="team "+side;
+ const h=document.createElement("div");
+ h.className="team home";
+ h.textContent=home;
 
- const img=document.createElement("img");
- img.className="badge-img";
- img.alt=team+" badge";
- img.loading="lazy";
- img.style.display="none";
+ const vs=document.createElement("span");
+ vs.className="vs";
+ vs.textContent="VS";
 
- const fallback=document.createElement("span");
- fallback.className="fallback-badge";
- fallback.textContent=initials(team);
+ const a=document.createElement("div");
+ a.className="team away";
+ a.textContent=away;
 
- const name=document.createElement("span");
- name.className="team-name";
- name.textContent=team;
+ match.append(h,vs,a);
+ row.append(match);
 
- img.onload=function(){
-  img.style.display="block";
-  fallback.style.display="none";
- };
- img.onerror=function(){
-  img.style.display="none";
-  fallback.style.display="grid";
- };
-
- const lookupName=aliases[team]||team;
- fetch("https://www.thesportsdb.com/api/v1/json/3/searchteams.php?t="+encodeURIComponent(lookupName))
- .then(response=>response.json())
- .then(data=>{
-  const results=data && data.teams ? data.teams : [];
-  const normalize=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
-  const wanted=normalize(lookupName);
-  const exact=results.find(t=>normalize(t.strTeam)===wanted);
-  const badge=exact && (exact.strBadge||exact.strTeamBadge);
-  if(badge) img.src=badge;
- })
- .catch(()=>{});
-
- if(side==="away"){
-  div.append(name,img,fallback);
- }else{
-  div.append(img,fallback,name);
+ if(pick){
+  const p=document.createElement("div");
+  p.className="pick";
+  p.textContent=pick;
+  row.append(p);
  }
- return div;
+ return row;
 }
 
-function renderFixtures(id,fixtures){
+function renderMatches(id,matches,showPicks=false){
  const target=document.getElementById(id);
  target.innerHTML="";
- fixtures.forEach(f=>{
-  const row=document.createElement("div");
-  row.className="fixture";
-  const match=document.createElement("div");
-  match.className="match";
-  const vs=document.createElement("span");
-  vs.className="vs";
-  vs.textContent="VS";
-  match.append(makeTeam(f[0],"home"),vs,makeTeam(f[1],"away"));
-  row.append(match);
-  target.append(row);
+ matches.forEach(m=>{
+  target.append(makeMatch(m[0],m[1],showPicks?m[2]:""));
  });
 }
 
-/* TODAY'S VIP 1 — 9 MATCHES */
+/* VIP 1 */
 const vip1=[
- ["Hull City","Tottenham"],
- ["Atalanta BC","Genoa"],
- ["Juventus","Monza"],
- ["Benfica","Braga"],
- ["Espanyol","Celta Vigo"],
- ["Gaziantep FK","Besiktas"],
- ["Smouha SC","Zamalek SC"],
- ["FK Teplice","Sparta Prague"],
- ["NK Lokomotiva Zagreb","GNK Dinamo Zagreb"]
+ ["Sassuolo","Parma Calcio"],
+ ["Augsburg","Paderborn"],
+ ["Man City","Hull City"],
+ ["Leeds United","Fulham"],
+ ["Valencia","Espanyol"],
+ ["AC Milan","Como 1907"],
+ ["Voltigeurs de Chateaubriant","Brest"],
+ ["Liverpool","Tottenham"],
+ ["Osasuna","Villarreal"],
+ ["RB Leipzig","Borussia Dortmund"],
+ ["Barcelona","Real Sociedad"]
 ];
 
-/* TODAY'S VIP 2 — 10 MATCHES */
+/* VIP 2 */
 const vip2=[
- ["Fenerbahce Gelisim","Konya Basket"],
- ["Sacred Heart Pioneers","Queens NC Royals"],
- ["SK Slavia Prague","BK Nova Hut Ostrava"],
- ["GS Lavriou","Kronos Agiou Dimitriou"],
- ["Bnei Yehuda","Hapoel Rishon Lezion"],
- ["Hapoel Lev Jerusalem","Maccabi Urban Ramat Gan"],
- ["Hapoel Galil Elyon","Hapoel Beer Sheva"],
- ["Tindastoll","Stjarnan"],
- ["Bini, Victor","Mouilleron Salvo, Manuel"],
- ["Orlov, Vladyslav","Tenti, Fermin"]
+ ["Sevilla","Racing Santander"],
+ ["Rotari, Alexei","Gribcov, Dmitri"],
+ ["Man City","Hull City"],
+ ["Bournemouth","Coventry City"],
+ ["Southampton","Blackburn Rovers"],
+ ["Merkezefendi Belediyesi Denizli Basket","Bordo BK"],
+ ["Excelsior Rotterdam","Alkmaar"],
+ ["Galatasaray Istanbul","Alanyaspor"],
+ ["Liverpool","Tottenham"],
+ ["Osasuna","Villarreal"],
+ ["Roma","Juventus"],
+ ["Barcelona","Real Sociedad"]
 ];
 
-renderFixtures("vip1Fixtures",vip1);
-renderFixtures("vip2Fixtures",vip2);
+/* VIP 3 */
+const vip3=[
+ ["Lommel SK","RAAL La Louviere"],
+ ["KV Waasland-Beveren","Yellow-Red KV Mechelen"]
+];
 
-/* ALL 12 VIP 2 WINNING MATCHES */
+/* SUPREME VIP */
+const supreme=[
+ ["Klymenko, Kostiantyn","Semenets, Serhii"],
+ ["Kicker, Nicolas","De la Fuente, Santiago"],
+ ["Iraklis 2022","BC Kolossos Rhodes"],
+ ["Parma Permsky Kray","CSKA Moscow"],
+ ["Rotari, Alexei","Gribcov, Dmitri"],
+ ["Roca Batalla, Oriol","Guillen Meza, Alvaro"],
+ ["Alexandrova, Ekaterina","Zhang, Shuai"],
+ ["Alves, Mateus","Hernandez, Alex"],
+ ["Garland, Joanna","Minnen, Greet"]
+];
+
+/* FREE GAMES */
+const freeGames=[
+ ["Brentford","Newcastle","Home (+0.5) — 1.30"],
+ ["Man City","Hull City","Home — 1.26"],
+ ["Leeds United","Fulham","Home or Away — 1.29"],
+ ["Bournemouth","Coventry City","Home — 1.41"],
+ ["Liverpool","Tottenham","Over 8.5 corners — 1.34"],
+ ["Sevilla","Racing Santander","Away (0:3) — 1.25"],
+ ["Valencia","Espanyol","Away (0:2) — 1.23"]
+];
+
+renderMatches("vip1Fixtures",vip1);
+renderMatches("vip2Fixtures",vip2);
+renderMatches("vip3Fixtures",vip3);
+renderMatches("supremeFixtures",supreme);
+renderMatches("freeFixtures",freeGames,true);
+
+function copyFreeCode(){
+ const code="BPEL2J";
+ if(navigator.clipboard && window.isSecureContext){
+  navigator.clipboard.writeText(code).then(()=>{
+   document.getElementById("copyMessage").textContent="Booking code copied: "+code;
+  }).catch(()=>{
+   document.getElementById("copyMessage").textContent="Your free booking code is BPEL2J";
+  });
+ }else{
+  document.getElementById("copyMessage").textContent="Your free booking code is BPEL2J";
+ }
+}
+
+/* PREVIOUS VIP 2 WINNING RECORDS */
 const vip2Wins=[
  {home:"Brighton",away:"Everton",score:"2–1",pick:"Home (+0.5)",odds:"1.23",market:"Asian Handicap 0.5"},
  {home:"Sunderland AFC",away:"Nottingham Forest",score:"2–2",pick:"Away (+0.5)",odds:"1.29",market:"Asian Handicap -0.5"},
@@ -321,19 +391,24 @@ function renderWin(item){
 
  const match=document.createElement("div");
  match.className="match";
+
+ const h=document.createElement("div");
+ h.className="team home";
+ h.textContent=item.home;
+
  const vs=document.createElement("span");
  vs.className="vs";
  vs.textContent="VS";
- match.append(makeTeam(item.home,"home"),vs,makeTeam(item.away,"away"));
+
+ const a=document.createElement("div");
+ a.className="team away";
+ a.textContent=item.away;
+
+ match.append(h,vs,a);
 
  const details=document.createElement("div");
  details.className="history-details";
- details.innerHTML=
-  'Final Score: <span class="score">'+item.score+'</span><br>'+
-  'Winning Selection: <b>'+item.pick+'</b><br>'+
-  'Odds: <b>'+item.odds+'</b>'+
-  (item.market?'<br>Market: '+item.market:'')+
-  '<br>Result: <strong>WON ✓</strong>';
+ details.textContent="Final Score: "+item.score+" | Winning Selection: "+item.pick+" | Odds: "+item.odds+(item.market?" | Market: "+item.market:"")+" | Result: WON ✓";
 
  card.append(top,match,details);
  return card;
@@ -362,37 +437,29 @@ vvip3Wins.forEach(item=>{
  won.textContent="WON ✓";
  top.append(title,won);
 
- const match=document.createElement("div");
- match.className="match";
- const vs=document.createElement("span");
- vs.className="vs";
- vs.textContent="VS";
- match.append(makeTeam(item.home,"home"),vs,makeTeam(item.away,"away"));
-
  const details=document.createElement("div");
  details.className="history-details";
- details.innerHTML=
-  'Final Score: <span class="score">'+item.score+'</span><br>'+
-  'Winning Selection: <b>'+item.pick+'</b><br>'+
-  'Result: <strong>WON ✓</strong>';
+ details.textContent="Final Score: "+item.score+" | Winning Selection: "+item.pick+" | Result: WON ✓";
 
- card.append(top,match,details);
+ card.append(top,details);
  vvip3Box.append(card);
 });
 
-/* FINAL SCORES AT THE BOTTOM */
+/* PREVIOUS FINAL SCORES */
 const finalScores=document.getElementById("finalScores");
 vip2Wins.forEach(item=>{
  const row=document.createElement("div");
  row.className="final-row";
+
  const teams=document.createElement("span");
  teams.textContent=item.home+" vs "+item.away;
+
  const result=document.createElement("strong");
  result.textContent=item.score+" — WON";
+
  row.append(teams,result);
  finalScores.append(row);
 });
 </script>
 </body>
 </html>
-
