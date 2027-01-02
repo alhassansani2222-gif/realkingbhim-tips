@@ -32,12 +32,11 @@ nav a{display:inline-block;color:white;text-decoration:none;padding:10px 8px}
 .buy,.action{display:block;text-align:center;background:var(--red);color:white;text-decoration:none;border:0;border-radius:5px;padding:13px;width:100%;font-weight:bold;font-size:13px;cursor:pointer}
 .action{margin-top:8px}
 .secondary{background:#222}
-.note{text-align:center;color:#888;font-size:10px;padding:10px}
 .panel{padding:16px}
 .panel h2{margin:0 0 12px;font-size:16px;color:var(--red)}
 .field{width:100%;padding:12px;border:1px solid #ccc;border-radius:5px;margin:6px 0 12px;font-size:14px}
 .free-box{padding:18px;text-align:center;background:#fff;border:1px dashed #bbb;border-radius:8px;line-height:1.8}
-.game{background:#fff;border:1px solid #ddd;border-left:4px solid var(--gold);border-radius:6px;padding:12px;margin:10px 0;line-height:1.7}
+.game{background:#fff;border:1px solid #ddd;border-left:4px solid var(--gold);border-radius:6px;padding:12px;margin:10px 0;line-height:1.7;text-align:left}
 .game strong{color:#222}
 .game .result{font-weight:bold;color:var(--red)}
 .game code{display:block;background:#f3f3f3;padding:8px;margin-top:7px;overflow-wrap:anywhere}
@@ -51,6 +50,7 @@ footer{background:#080808;color:#aaa;text-align:center;padding:16px;font-size:11
 .notice.error{background:#ffe8e8;color:#9b001c}
 .notice.success{background:#e6f8eb;color:#17652e}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.admin-link{display:block;background:#222;color:white;text-align:center;text-decoration:none;padding:13px;border-radius:5px;font-weight:bold}
 @media(max-width:480px){.grid{grid-template-columns:1fr}.brand{font-size:12px}}
 </style>
 </head>
@@ -75,7 +75,7 @@ footer{background:#080808;color:#aaa;text-align:center;padding:16px;font-size:11
  <h1>REALKINGBHIM FIXED GAMES</h1>
  <p>PREMIUM FOOTBALL • BASKETBALL • TENNIS PREDICTIONS</p>
  <p>Quality selections • Smart predictions</p>
- <span>⚽ 1 JANUARY 2027 VIP UPDATE ⚽</span>
+ <span>⚽ PREMIUM VIP PACKAGES ⚽</span>
 </section>
 
 <main class="container">
@@ -86,7 +86,7 @@ footer{background:#080808;color:#aaa;text-align:center;padding:16px;font-size:11
 <section class="package" id="vip1">
  <div class="package-head"><h2>🔥 VIP 1</h2><div class="price">GH₵30</div></div>
  <div class="package-body">
-  <div class="locked">🔒 <strong>VIP 1 SELECTIONS LOCKED</strong><br>Subscribe to access today's selections and booking code.</div>
+  <div class="locked">🔒 <strong>VIP 1 SELECTIONS LOCKED</strong><br>Subscribe to access VIP 1 selections and booking code.</div>
   <button class="buy" onclick="buyPackage(1)">BUY VIP 1 — GH₵30</button>
  </div>
 </section>
@@ -94,7 +94,7 @@ footer{background:#080808;color:#aaa;text-align:center;padding:16px;font-size:11
 <section class="package" id="vip2">
  <div class="package-head"><h2>💥 VIP 2</h2><div class="price">GH₵80</div></div>
  <div class="package-body">
-  <div class="locked">🔒 <strong>VIP 2 SELECTIONS LOCKED</strong><br>Subscribe to access today's selections and booking code.</div>
+  <div class="locked">🔒 <strong>VIP 2 SELECTIONS LOCKED</strong><br>Subscribe to access VIP 2 selections and booking code.</div>
   <button class="buy" onclick="buyPackage(2)">BUY VIP 2 — GH₵80</button>
  </div>
 </section>
@@ -102,7 +102,7 @@ footer{background:#080808;color:#aaa;text-align:center;padding:16px;font-size:11
 <section class="package" id="vip3">
  <div class="package-head"><h2>👑 VIP 3</h2><div class="price">GH₵120</div></div>
  <div class="package-body">
-  <div class="locked">🔒 <strong>VIP 3 SELECTIONS LOCKED</strong><br>Subscribe to access today's selections and booking code.</div>
+  <div class="locked">🔒 <strong>VIP 3 SELECTIONS LOCKED</strong><br>Subscribe to access VIP 3 selections and booking code.</div>
   <button class="buy" onclick="buyPackage(3)">BUY VIP 3 — GH₵120</button>
  </div>
 </section>
@@ -110,7 +110,7 @@ footer{background:#080808;color:#aaa;text-align:center;padding:16px;font-size:11
 <section class="package" id="vip4">
  <div class="package-head"><h2>💎 VVIP 4 — CORRECT SCORE</h2><div class="price">GH₵400</div></div>
  <div class="package-body">
-  <div class="locked">🔒 <strong>VVIP 4 SELECTIONS LOCKED</strong><br>Subscribe to access today's correct-score selections and booking code.</div>
+  <div class="locked">🔒 <strong>VVIP 4 SELECTIONS LOCKED</strong><br>Subscribe to access correct-score selections and booking code.</div>
   <button class="buy" onclick="buyPackage(4)">BUY VVIP 4 — GH₵400</button>
  </div>
 </section>
@@ -129,11 +129,11 @@ footer{background:#080808;color:#aaa;text-align:center;padding:16px;font-size:11
  <label>Email address</label>
  <input class="field" type="email" id="subscriberEmail" placeholder="Enter your email" autocomplete="email">
 
- <label>Phone number (for registration)</label>
+ <label>Phone number</label>
  <input class="field" type="tel" id="subscriberPhone" placeholder="Phone number">
 
  <label>Password</label>
- <input class="field" type="password" id="subscriberPassword" placeholder="Enter your password" autocomplete="current-password">
+ <input class="field" type="password" id="subscriberPassword" placeholder="Minimum 8 characters" autocomplete="current-password">
 
  <div class="grid">
   <button class="action" onclick="subscriberLogin()">SIGN IN</button>
@@ -142,58 +142,17 @@ footer{background:#080808;color:#aaa;text-align:center;padding:16px;font-size:11
  <button class="action secondary" onclick="subscriberLogout()">SIGN OUT</button>
 
  <div id="subscriberDashboard" class="hidden">
-  <div class="status">Your account and purchased games</div>
+  <div class="status">YOUR SUBSCRIPTION AND GAMES</div>
   <div id="myGames">Loading your games...</div>
+  <button class="action secondary" onclick="loadSubscriberDashboard()">REFRESH MY GAMES</button>
  </div>
 </section>
 
 <div class="heading" id="admin">🔐 ADMIN DASHBOARD</div>
 <section class="panel">
- <h2>Admin Login</h2>
- <label>Admin email</label>
- <input class="field" type="email" id="adminEmail" placeholder="Admin email">
- <label>Admin password</label>
- <input class="field" type="password" id="adminPassword" placeholder="Admin password">
- <button class="action secondary" onclick="adminLogin()">ADMIN SIGN IN</button>
- <button class="action secondary" onclick="adminLogout()">ADMIN SIGN OUT</button>
- <div id="adminStatus" class="notice">Administrator access only.</div>
-
- <div id="adminDashboard" class="hidden">
-  <hr>
-  <h2>Upload a game</h2>
-  <label>Package</label>
-  <select class="field" id="gamePackage">
-   <option value="1">VIP 1</option>
-   <option value="2">VIP 2</option>
-   <option value="3">VIP 3</option>
-   <option value="4">VVIP 4</option>
-   <option value="5">Free Games</option>
-  </select>
-  <label>Fixture / Match</label>
-  <input class="field" id="gameFixture" placeholder="Example: Team A vs Team B">
-  <label>Selection / Prediction</label>
-  <input class="field" id="gameSelection" placeholder="Example: Home win">
-  <label>Odds</label>
-  <input class="field" type="number" step="0.01" id="gameOdds" placeholder="Example: 1.85">
-  <label>Booking code (optional)</label>
-  <input class="field" id="gameCode" placeholder="Booking code">
-  <button class="action" onclick="addGame()">UPLOAD GAME</button>
-
-  <hr>
-  <h2>Manage games and results</h2>
-  <button class="action secondary" onclick="loadAdminGames()">REFRESH GAMES</button>
-  <div id="adminGames">Sign in to manage games.</div>
-
-  <hr>
-  <h2>Subscribers</h2>
-  <button class="action secondary" onclick="loadSubscribers()">VIEW SUBSCRIBERS</button>
-  <div id="subscribersList"></div>
-
-  <hr>
-  <h2>Payment records</h2>
-  <button class="action secondary" onclick="loadPayments()">VIEW PAYMENTS</button>
-  <div id="paymentsList"></div>
- </div>
+ <h2>Administrator access</h2>
+ <p>Game uploads, results, subscribers and payment records are managed separately in your secure admin dashboard.</p>
+ <a class="admin-link" href="https://realkingbhim-admin-dashboard.alhassansani2222.workers.dev/" target="_blank" rel="noopener">OPEN ADMIN DASHBOARD</a>
 </section>
 
 <div class="heading">REALKINGBHIM TIPS</div>
@@ -208,24 +167,26 @@ footer{background:#080808;color:#aaa;text-align:center;padding:16px;font-size:11
 <footer>© 2027 REALKINGBHIM TIPS. All Rights Reserved.</footer>
 
 <script>
-const API = "https://hidden-tree-c02frealkingbhim-tips-api.alhassansani2222.workers.dev";
+const API = "https://realkingbhim-customer-api.alhassansani2222.workers.dev";
 
 let subscriberToken = localStorage.getItem("rb_subscriber_token") || "";
-let adminToken = localStorage.getItem("rb_admin_token") || "";
 
 const packages = {
-  1:{name:"VIP 1",price:30,link:"https://paystack.shop/pay/8yuvw5h4-i"},
-  2:{name:"VIP 2",price:80,link:"https://paystack.shop/pay/p5tgcalrh1"},
-  3:{name:"VIP 3",price:120,link:"https://paystack.shop/pay/sdofh9gf46"},
-  4:{name:"VVIP 4",price:400,link:"https://paystack.shop/pay/sw16liz1yx"}
+  1:{name:"VIP 1",price:30},
+  2:{name:"VIP 2",price:80},
+  3:{name:"VIP 3",price:120},
+  4:{name:"VVIP 4",price:400}
 };
 
 function toggleMenu(){
  const nav=document.getElementById("nav");
  nav.style.display=nav.style.display==="block"?"none":"block";
 }
+
 document.querySelectorAll("#nav a").forEach(link=>{
- link.addEventListener("click",()=>document.getElementById("nav").style.display="none");
+ link.addEventListener("click",()=>{
+  document.getElementById("nav").style.display="none";
+ });
 });
 
 function message(id,text,type=""){
@@ -235,42 +196,47 @@ function message(id,text,type=""){
  el.classList.remove("hidden");
 }
 
-async function api(path, options={}, token=""){
+async function api(path,options={},token=""){
  const headers={"Content-Type":"application/json",...(options.headers||{})};
  if(token) headers.Authorization="Bearer "+token;
- const response=await fetch(API+path,{...options,headers,credentials:"include"});
+
+ const response=await fetch(API+path,{
+  ...options,
+  headers
+ });
+
  let data={};
- try{data=await response.json()}catch(e){}
- if(!response.ok) throw new Error(data.error||data.message||"Request failed ("+response.status+")");
+ try{data=await response.json();}catch(e){}
+
+ if(!response.ok){
+  throw new Error(data.error||data.message||"Request failed ("+response.status+")");
+ }
  return data;
 }
 
-function getError(error){return error.message||"Something went wrong. Please try again."}
-
-async function loadFreeGames(){
- const box=document.getElementById("freeGames");
- try{
-  const data=await api("/api/games?package_id=5");
-  const games=data.games||data||[];
-  if(!Array.isArray(games)||!games.length){box.textContent="No free games have been published yet.";return;}
-  box.innerHTML="";
-  games.forEach(g=>box.appendChild(gameCard(g,false)));
- }catch(e){box.textContent="Free games could not be loaded right now.";}
+function getError(error){
+ return error.message||"Something went wrong. Please try again.";
 }
 
 function gameCard(g,showCode){
  const div=document.createElement("div");
  div.className="game";
+
  const fixture=document.createElement("strong");
  fixture.textContent=g.fixture||"Fixture";
+
  const selection=document.createElement("div");
  selection.textContent="Selection: "+(g.selection||"—");
+
  const odds=document.createElement("div");
  odds.textContent="Odds: "+(g.odds??"—");
+
  const result=document.createElement("div");
  result.className="result";
  result.textContent="Result: "+(g.result||"Pending");
+
  div.append(fixture,selection,odds,result);
+
  if(showCode&&g.booking_code){
   const code=document.createElement("code");
   code.textContent="Booking code: "+g.booking_code;
@@ -279,221 +245,198 @@ function gameCard(g,showCode){
  return div;
 }
 
+async function loadFreeGames(){
+ const box=document.getElementById("freeGames");
+ box.textContent="Loading free games...";
+
+ try{
+  const data=await api("/api/games?package_id=5");
+  const games=data.games||[];
+
+  if(!games.length){
+   box.textContent="No free games have been published yet.";
+   return;
+  }
+
+  box.innerHTML="";
+  games.forEach(g=>box.appendChild(gameCard(g,true)));
+ }catch(e){
+  box.textContent="Free games could not be loaded right now.";
+ }
+}
+
 async function subscriberRegister(){
  const email=document.getElementById("subscriberEmail").value.trim();
  const phone=document.getElementById("subscriberPhone").value.trim();
  const password=document.getElementById("subscriberPassword").value;
- if(!email||!password){message("subscriberStatus","Enter your email and password.","error");return;}
+
+ if(!email||!password){
+  message("subscriberStatus","Enter your email and password.","error");
+  return;
+ }
+
+ if(password.length<8){
+  message("subscriberStatus","Password must contain at least 8 characters.","error");
+  return;
+ }
+
  try{
-  const data=await api("/api/register",{method:"POST",body:JSON.stringify({email,phone,password})});
-  if(data.token){subscriberToken=data.token;localStorage.setItem("rb_subscriber_token",subscriberToken);}
-  message("subscriberStatus",data.message||"Account created. You can now sign in.","success");
+  const data=await api("/api/register",{
+   method:"POST",
+   body:JSON.stringify({email,phone,password})
+  });
+
+  subscriberToken=data.token||"";
+  if(subscriberToken){
+   localStorage.setItem("rb_subscriber_token",subscriberToken);
+  }
+
+  message("subscriberStatus",data.message||"Account created successfully.","success");
+
   if(subscriberToken) await loadSubscriberDashboard();
- }catch(e){message("subscriberStatus",getError(e),"error");}
+
+ }catch(e){
+  message("subscriberStatus",getError(e),"error");
+ }
 }
 
 async function subscriberLogin(){
  const email=document.getElementById("subscriberEmail").value.trim();
  const password=document.getElementById("subscriberPassword").value;
- if(!email||!password){message("subscriberStatus","Enter your email and password.","error");return;}
+
+ if(!email||!password){
+  message("subscriberStatus","Enter your email and password.","error");
+  return;
+ }
+
  try{
-  const data=await api("/api/login",{method:"POST",body:JSON.stringify({email,password})});
+  const data=await api("/api/login",{
+   method:"POST",
+   body:JSON.stringify({email,password})
+  });
+
   subscriberToken=data.token||"";
-  if(subscriberToken)localStorage.setItem("rb_subscriber_token",subscriberToken);
-  message("subscriberStatus",data.message||"Signed in successfully.","success");
+  if(subscriberToken){
+   localStorage.setItem("rb_subscriber_token",subscriberToken);
+  }
+
+  message("subscriberStatus","Signed in successfully.","success");
   await loadSubscriberDashboard();
- }catch(e){message("subscriberStatus",getError(e),"error");}
+
+ }catch(e){
+  message("subscriberStatus",getError(e),"error");
+ }
 }
 
 async function loadSubscriberDashboard(){
  try{
   const me=await api("/api/me",{},subscriberToken);
+
   document.getElementById("subscriberDashboard").classList.remove("hidden");
+
   const data=await api("/api/games",{},subscriberToken);
-  const games=data.games||data||[];
+  const games=data.games||[];
   const box=document.getElementById("myGames");
+
   box.innerHTML="";
-  if(!Array.isArray(games)||!games.length){box.textContent="No games are currently available to your account.";return;}
+
+  if(!games.length){
+   box.textContent="No games are currently available to your account.";
+   return;
+  }
+
   games.forEach(g=>box.appendChild(gameCard(g,true)));
+
  }catch(e){
   document.getElementById("subscriberDashboard").classList.add("hidden");
   message("subscriberStatus","Please sign in again: "+getError(e),"error");
  }
 }
 
-function subscriberLogout(){
+async function subscriberLogout(){
+ try{
+  if(subscriberToken){
+   await api("/api/logout",{method:"POST"},subscriberToken);
+  }
+ }catch(e){}
+
  subscriberToken="";
  localStorage.removeItem("rb_subscriber_token");
+
  document.getElementById("subscriberDashboard").classList.add("hidden");
  message("subscriberStatus","You have signed out.");
-}
-
-async function adminLogin(){
- const email=document.getElementById("adminEmail").value.trim();
- const password=document.getElementById("adminPassword").value;
- if(!email||!password){message("adminStatus","Enter your admin email and password.","error");return;}
- try{
-  const data=await api("/api/admin/login",{method:"POST",body:JSON.stringify({email,password})});
-  adminToken=data.token||"";
-  if(adminToken)localStorage.setItem("rb_admin_token",adminToken);
-  document.getElementById("adminDashboard").classList.remove("hidden");
-  message("adminStatus",data.message||"Admin signed in.","success");
-  await loadAdminGames();
- }catch(e){message("adminStatus",getError(e),"error");}
-}
-
-function adminLogout(){
- adminToken="";
- localStorage.removeItem("rb_admin_token");
- document.getElementById("adminDashboard").classList.add("hidden");
- message("adminStatus","Admin signed out.");
-}
-
-async function addGame(){
- const payload={
-  package_id:Number(document.getElementById("gamePackage").value),
-  fixture:document.getElementById("gameFixture").value.trim(),
-  selection:document.getElementById("gameSelection").value.trim(),
-  odds:Number(document.getElementById("gameOdds").value),
-  booking_code:document.getElementById("gameCode").value.trim(),
-  result:"Pending"
- };
- if(!payload.fixture||!payload.selection||!payload.odds||payload.odds<=0){
-  message("adminStatus","Enter the fixture, selection and valid odds.","error");return;
- }
- try{
-  await api("/api/admin/games",{method:"POST",body:JSON.stringify(payload)},adminToken);
-  message("adminStatus","Game uploaded successfully.","success");
-  document.getElementById("gameFixture").value="";
-  document.getElementById("gameSelection").value="";
-  document.getElementById("gameOdds").value="";
-  document.getElementById("gameCode").value="";
-  await loadAdminGames();
- }catch(e){message("adminStatus",getError(e),"error");}
-}
-
-async function loadAdminGames(){
- const box=document.getElementById("adminGames");
- box.textContent="Loading games...";
- try{
-  const data=await api("/api/games",{},adminToken);
-  const games=data.games||data||[];
-  box.innerHTML="";
-  if(!Array.isArray(games)||!games.length){box.textContent="No games have been uploaded.";return;}
-  games.forEach(g=>{
-   const card=gameCard(g,true);
-   const label=document.createElement("label");
-   label.textContent="Update result";
-   const select=document.createElement("select");
-   select.className="field";
-   ["Pending","Won","Lost","Void"].forEach(v=>{
-    const opt=document.createElement("option");
-    opt.value=v;opt.textContent=v;
-    if((g.result||"Pending")===v)opt.selected=true;
-    select.appendChild(opt);
-   });
-   const update=document.createElement("button");
-   update.className="action";
-   update.textContent="SAVE RESULT";
-   update.onclick=()=>updateGame(g.id,{result:select.value});
-   const del=document.createElement("button");
-   del.className="action secondary";
-   del.textContent="DELETE GAME";
-   del.onclick=()=>deleteGame(g.id);
-   card.append(label,select,update,del);
-   box.appendChild(card);
-  });
- }catch(e){box.textContent="Could not load games: "+getError(e);}
-}
-
-async function updateGame(id,payload){
- try{
-  await api("/api/admin/games/"+id,{method:"PATCH",body:JSON.stringify(payload)},adminToken);
-  message("adminStatus","Game result updated.","success");
-  await loadAdminGames();
- }catch(e){message("adminStatus",getError(e),"error");}
-}
-
-async function deleteGame(id){
- if(!confirm("Delete this game?"))return;
- try{
-  await api("/api/admin/games/"+id,{method:"DELETE"},adminToken);
-  message("adminStatus","Game deleted.","success");
-  await loadAdminGames();
- }catch(e){message("adminStatus",getError(e),"error");}
-}
-
-async function loadSubscribers(){
- const box=document.getElementById("subscribersList");
- box.textContent="Loading subscribers...";
- try{
-  const data=await api("/api/admin/subscribers",{},adminToken);
-  const list=data.subscribers||data||[];
-  box.textContent=JSON.stringify(list,null,2);
- }catch(e){box.textContent=getError(e);}
-}
-
-async function loadPayments(){
- const box=document.getElementById("paymentsList");
- box.textContent="Loading payments...";
- try{
-  const data=await api("/api/admin/payments",{},adminToken);
-  const list=data.payments||data||[];
-  box.textContent=JSON.stringify(list,null,2);
- }catch(e){box.textContent=getError(e);}
 }
 
 async function buyPackage(id){
  const item=packages[id];
  if(!item)return;
+
  if(!subscriberToken){
   alert("Please create a subscriber account or sign in before purchasing.");
   location.hash="#account";
   return;
  }
+
  try{
   const data=await api("/api/payments/initialize",{
    method:"POST",
    body:JSON.stringify({package_id:id})
   },subscriberToken);
-  const url=data.authorization_url||data.authorizationUrl||data.url;
-  if(url){location.href=url;return;}
-  if(data.reference){
-   alert("Payment initialized. Reference: "+data.reference);
+
+  const checkout=data.authorization_url;
+
+  if(checkout){
+   location.href=checkout;
    return;
   }
-  alert("The payment server did not return a checkout link. Please contact admin.");
- }catch(e){alert("Payment could not be started: "+getError(e));}
+
+  alert("Paystack did not return a checkout link. Please contact admin.");
+
+ }catch(e){
+  alert("Payment could not be started: "+getError(e));
+ }
 }
 
 async function verifyPaymentReturn(){
  const params=new URLSearchParams(location.search);
  const reference=params.get("reference")||params.get("trxref");
+
  if(!reference)return;
+
+ if(!subscriberToken){
+  message("globalMessage","Payment return detected. Please sign in with the account used to make the payment, then contact admin if access does not appear.","error");
+  return;
+ }
+
  try{
   const data=await api("/api/payments/verify",{
-   method:"POST",body:JSON.stringify({reference})
+   method:"POST",
+   body:JSON.stringify({reference})
   },subscriberToken);
-  alert(data.message||"Payment verification response received.");
+
+  message("globalMessage",data.message||"Payment verification response received.","success");
+
   history.replaceState({},document.title,location.pathname);
-  if(subscriberToken)await loadSubscriberDashboard();
+
+  await loadSubscriberDashboard();
+
  }catch(e){
-  alert("Payment verification could not be completed: "+getError(e));
+  message("globalMessage","Payment verification: "+getError(e),"error");
  }
 }
 
 async function start(){
  await loadFreeGames();
- if(subscriberToken)await loadSubscriberDashboard();
- if(adminToken){
-  try{
-   document.getElementById("adminDashboard").classList.remove("hidden");
-   await loadAdminGames();
-  }catch(e){}
+
+ if(subscriberToken){
+  await loadSubscriberDashboard();
  }
+
  await verifyPaymentReturn();
 }
+
 start();
 </script>
 </body>
 </html>
+
