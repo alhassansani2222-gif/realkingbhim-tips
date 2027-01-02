@@ -111,7 +111,7 @@ footer{background:#080808;color:#aaa;text-align:center;padding:16px;font-size:11
  <div class="package-head"><h2>💎 VVIP 4 — CORRECT SCORE</h2><div class="price">GH₵400</div></div>
  <div class="package-body">
   <div class="locked">🔒 <strong>VVIP 4 SELECTIONS LOCKED</strong><br>Subscribe to access correct-score selections and booking code.</div>
-  <button class="buy" onclick="buyPackage(4)">BUY VVIP 4 — GH₵400</button>
+  <button class="buy" onclick="buyPackage(5)">BUY VVIP 4 — GH₵400</button>
  </div>
 </section>
 
@@ -167,7 +167,7 @@ footer{background:#080808;color:#aaa;text-align:center;padding:16px;font-size:11
 <footer>© 2027 REALKINGBHIM TIPS. All Rights Reserved.</footer>
 
 <script>
-const API = "https://realkingbhim-customer-api.alhassansani2222.workers.dev";
+const API = "https://realkingbhim-customer-api-v2.alhassansani2222.workers.dev";
 
 let subscriberToken = localStorage.getItem("rb_subscriber_token") || "";
 
@@ -175,7 +175,7 @@ const packages = {
   1:{name:"VIP 1",price:30},
   2:{name:"VIP 2",price:80},
   3:{name:"VIP 3",price:120},
-  4:{name:"VVIP 4",price:400}
+  5:{name:"VVIP 4",price:400}
 };
 
 function toggleMenu(){
@@ -209,7 +209,7 @@ async function api(path,options={},token=""){
  try{data=await response.json();}catch(e){}
 
  if(!response.ok){
-  throw new Error(data.error||data.message||"Request failed ("+response.status+")");
+  throw new Error(data.detail||data.error||data.message||"Request failed ("+response.status+")");
  }
  return data;
 }
@@ -250,7 +250,7 @@ async function loadFreeGames(){
  box.textContent="Loading free games...";
 
  try{
-  const data=await api("/api/games?package_id=5");
+  const data=await api("/api/games?package_id=4");
   const games=data.games||[];
 
   if(!games.length){
@@ -261,7 +261,7 @@ async function loadFreeGames(){
   box.innerHTML="";
   games.forEach(g=>box.appendChild(gameCard(g,true)));
  }catch(e){
-  box.textContent="Free games could not be loaded right now.";
+  box.textContent="Free games could not be loaded: "+getError(e);
  }
 }
 
@@ -291,7 +291,7 @@ async function subscriberRegister(){
    localStorage.setItem("rb_subscriber_token",subscriberToken);
   }
 
-  message("subscriberStatus",data.message||"Account created successfully.","success");
+  message("subscriberStatus","Account created successfully.","success");
 
   if(subscriberToken) await loadSubscriberDashboard();
 
@@ -404,7 +404,7 @@ async function verifyPaymentReturn(){
  if(!reference)return;
 
  if(!subscriberToken){
-  message("globalMessage","Payment return detected. Please sign in with the account used to make the payment, then contact admin if access does not appear.","error");
+  message("globalMessage","Payment return detected. Please sign in with the account used to make the payment. Do not pay again.","error");
   return;
  }
 
